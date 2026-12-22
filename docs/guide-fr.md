@@ -1,0 +1,164 @@
+# Guide d’Estrade
+
+## Ce qu’il faut
+
+Un PC Windows et une télé Android sur le même réseau suffisent : l’assistant installe le reste.
+
+|   |   |
+| --- | --- |
+| **PC** | Windows 10 ou 11, avec une carte graphique NVIDIA, AMD ou Intel récente. |
+| **Télé** | Android TV ou Google TV : télé, Chromecast avec Google TV, box Android ou Fire TV. |
+| **Manettes** | Xbox, PlayStation, Nintendo ou autre, branchées en USB ou associées en Bluetooth à la télé, pas au PC. |
+| **Réseau** | Le PC en câble de préférence, la télé en câble ou en Wi-Fi 5 GHz. |
+
+## Installer l’assistant sur le PC
+
+L’assistant est un seul fichier, Estrade-PC.exe, sans installation.
+
+1. Télécharge Estrade-PC.exe depuis la page d’accueil du site.
+2. Lance-le. Si Windows affiche « Windows a protégé votre ordinateur », clique sur « Informations complémentaires », puis « Exécuter quand même ».
+3. Suis l’écran « Préparons ce PC » : l’assistant installe et démarre Sunshine, le programme qui envoie l’image à la télé.
+4. Choisis un identifiant et un mot de passe pour protéger l’accès à Sunshine. Ils restent sur ce PC.
+5. Active les manettes quand l’assistant le propose : il installe le pilote gratuit ViGEmBus.
+
+L’assistant a quatre pages : Ce PC (état, veille et arrêt, aide), Mes jeux, Émulateurs et Ma télé (association).
+
+## Installer l’app sur la télé
+
+L’app s’installe avec l’application gratuite Downloader et un code qui ne change jamais.
+
+1. Sur la télé, installe Downloader (de AFTVnews) depuis le Play Store.
+2. Ouvre Downloader et tape le code 8406945.
+3. Android demande d’autoriser Downloader à installer des applications : accepte, une seule fois.
+4. Installe Estrade, puis ouvre-la depuis l’écran d’accueil de la télé.
+
+Le code donne toujours la dernière version. Ensuite, l’app se met à jour toute seule.
+
+## Associer la télé et le PC
+
+L’association se fait une seule fois, avec un code à 4 chiffres affiché sur la télé.
+
+1. Ouvre Estrade sur la télé : elle cherche le PC sur le réseau.
+2. Choisis le PC, puis « Afficher le code ».
+3. Sur le PC, ouvre la page Ma télé de l’assistant, recopie les 4 chiffres et clique sur « Associer ».
+
+Si la télé ne trouve pas le PC, choisis « Ajouter un PC par son adresse » et tape l’adresse indiquée dans la page Ma télé.
+
+Si l’association échoue, clique sur « Débloquer » dans la page Ma télé, puis affiche un nouveau code.
+
+## Ajouter des jeux PC
+
+Les jeux Steam, Epic et GOG sont trouvés tout seuls : il suffit de choisir ceux à afficher sur la télé.
+
+1. Ouvre la page Mes jeux de l’assistant.
+2. Clique sur un jeu pour l’ajouter à la télé ou l’en retirer. Les jeux présents sur la télé sont entourés en jaune.
+3. Pour un autre jeu, clique sur « Ajouter un .exe » et choisis son programme.
+
+La télé relit la liste toutes les 30 secondes, ou quand tu la rouvres. Sur la télé, le bouton Options d’un jeu permet de l’épingler, de le masquer ou de lui donner sa propre image.
+
+## Émulateurs
+
+Plus de vingt-cinq émulateurs sont reconnus : Estrade connaît leurs types de fichiers et les options qui lancent un jeu en plein écran. Leur liste est sur la page d’accueil du site.
+
+1. Dans la page Émulateurs de l’assistant, clique sur « Ajouter un émulateur ».
+2. Choisis le programme .exe de l’émulateur, puis le dossier de tes jeux. Pour RetroArch, choisis aussi un cœur.
+3. Clique sur « Enregistrer », puis ajoute les jeux à la télé dans Mes jeux.
+
+Les émulateurs PS4, PS5 et Xbox One sont expérimentaux : ils lancent encore peu de jeux. Pour un émulateur inconnu, indique ses types de fichiers et ses options dans « Réglages de lancement ».
+
+Règle les manettes une fois dans chaque émulateur, en choisissant une manette Xbox (XInput). Préfère le mode « fenêtré sans bordure » au plein écran exclusif.
+
+## Jaquettes
+
+L’assistant cherche seul une jaquette pour chaque jeu ajouté à la télé.
+
+- Une image du même nom posée à côté du jeu passe en premier, par exemple Mario.png pour Mario.sfc.
+- Pour les jeux de cartouche, l’empreinte du fichier trouve la bonne jaquette même si le fichier est mal nommé.
+- Sinon, le nom du jeu est cherché dans les grandes bibliothèques de jaquettes, puis sur Steam.
+
+Sans jaquette, passe la souris sur le jeu dans Mes jeux et clique sur le crayon pour choisir une image.
+
+## Jouer à la manette
+
+Dans les menus d’Estrade, chaque manette valide avec son propre bouton, et les boutons affichés en bas de l’écran suivent la manette utilisée.
+
+| Action | Xbox | PlayStation | Nintendo | Télécommande |
+| --- | --- | --- | --- | --- |
+| **Valider** | A | ✕ | A (B en mode Xbox) | OK |
+| **Retour** | B | ○ | B (A en mode Xbox) | Retour |
+| **Options du jeu** | Y | △ | X | Appui long sur OK |
+| **Menu Estrade en jeu** | Menu + Affichage | Options + Share | + et − | Retour |
+
+Le menu Estrade en jeu s’ouvre en maintenant les deux boutons. Il permet de revenir à l’accueil sans fermer le jeu, de quitter le jeu, ou d’envoyer le bouton Xbox, Échap ou Alt + Tab au PC.
+
+Mode Xbox, activé par défaut : le PC voit toutes les manettes comme des manettes Xbox, et les menus d’Estrade font pareil. Les boutons affichés sont ceux d’une manette Xbox, et le bouton du bas valide, B sur une manette Nintendo.
+
+En jeu, c’est le jeu qui décide des boutons. « Inverser A/B et X/Y », dans les réglages de la télé, échange les boutons pour le jeu ; en mode Xbox, les menus suivent aussi.
+
+Chaque manette devient un joueur, quatre pour la plupart des jeux. « Essai des manettes », dans les réglages, vérifie les boutons ou les réattribue.
+
+## Réglages et réseau
+
+Dans les réglages de la télé, lance « Tester la connexion », puis « Appliquer » : Estrade choisit la définition et le débit qui restent fluides.
+
+Les réglages proposent aussi le nombre d’images par seconde, le format vidéo, la priorité entre réactivité et fluidité, le HDR, la sortie audio, la musique et les sons de l’accueil.
+
+Pour une image stable : le PC en câble réseau, la télé en câble ou en Wi-Fi 5 GHz, et pas de gros téléchargement pendant la partie.
+
+## Piloter le PC
+
+Depuis le menu Mes PC de la télé, tu peux allumer le PC, le mettre en veille ou l’éteindre.
+
+- Veille et arrêt : à activer une fois dans la page Ce PC de l’assistant.
+- Allumer : le réveil par le réseau (Wake-on-LAN) doit être activé sur le PC.
+- Mode PC : la même bibliothèque en plein écran sur le PC, pour y jouer à la manette.
+- L’icône près de l’horloge de Windows ouvre le mode PC, coupe le streaming ou lance l’assistant avec Windows.
+
+Pendant une partie lancée depuis la télé, un rideau cache le bureau Windows. Si un jeu tarde à s’ouvrir, par exemple sur un disque dur ancien, patiente : il passe devant dès que sa fenêtre s’ouvre.
+
+## Mises à jour
+
+L’app et l’assistant se mettent à jour seuls. Pour chercher à la main : « Rechercher une mise à jour » dans les réglages de la télé, ou sous le numéro de version dans l’assistant.
+
+## Batocera
+
+Un PC sous Batocera peut remplacer le PC Windows. Cette version est nouvelle et encore expérimentale.
+
+Il faut un PC classique, Internet pour l’installation et 400 Mo libres. Raspberry Pi et consoles portables ARM ne conviennent pas.
+
+1. Sur Batocera, appuie sur F1 au clavier, ouvre Applications, puis xterm. Par le réseau, connecte-toi en SSH.
+2. Tape cette ligne et attends la fin : `curl -sL https://estrade-gaming.duckdns.org/batocera.sh | bash`
+3. Dans le navigateur d’un PC, d’une tablette ou d’un téléphone du même réseau, ouvre l’adresse affichée et entre le code d’accès à 6 chiffres.
+4. Dans Mes jeux, choisis les jeux de la télé. Tes favoris de Batocera ont leur propre vue.
+5. Dans Ma télé, recopie les 4 chiffres affichés par Estrade sur la télé.
+
+La page de réglage ne sert qu’à choisir les jeux, associer la télé et faire les mises à jour. Pour jouer, tout se passe sur la télé.
+
+- Code d’accès oublié : sur la page, clique sur « Montrer le code sur l’écran de Batocera ».
+- Nouveaux jeux ajoutés dans Batocera : ouvre Mes jeux et clique sur Actualiser.
+- La télé ne trouve pas Batocera : choisis « Ajouter un PC par son adresse » et tape l’adresse indiquée dans Ma télé.
+- Image noire ou en retard : lance le jeu depuis la télé, puis clique sur Rapport dans Cette machine.
+
+Laisse un écran branché au PC Batocera : c’est son image qui part vers la télé. Débranche aussi les manettes reliées à ce PC, sinon elles peuvent prendre la place du premier joueur.
+
+Pour tout enlever, tape la même ligne en ajoutant `-s enlever` à la fin. Tes jeux ne sont pas touchés.
+
+## Jouer sur un téléphone
+
+La même app s’installe sur un téléphone Android. Elle reste en paysage et affiche une manette tactile pendant le jeu.
+
+- Branche une vraie manette, en Bluetooth ou en USB : la manette tactile disparaît, et revient quand tu la débranches.
+- L’engrenage en haut à gauche ouvre le menu du jeu. « Placer les boutons tactiles » permet de les déplacer et de changer leur taille.
+
+## Dépannage
+
+| Problème | Que faire |
+| --- | --- |
+| **La télé ne trouve pas le PC** | Vérifie que Sunshine tourne, dans la page Ce PC, et que les deux appareils sont sur le même réseau. Sinon, ajoute le PC par son adresse. |
+| **L’association échoue** | Page Ma télé, « Débloquer », puis un nouveau code. |
+| **Image noire ou en retard** | Passe le jeu en « fenêtré sans bordure » sur l’écran principal. Sinon, lance le jeu depuis la télé, puis « Copier le rapport » dans la page Ce PC. |
+| **L’image saccade** | « Tester la connexion » sur la télé, puis « Appliquer ». Baisse le débit ou passe en câble. |
+| **Manette sans effet dans un jeu Steam** | Page Ce PC, « Voir les étapes ». |
+| **Un nouveau jeu n’apparaît pas** | Mes jeux, « Actualiser », clique sur le jeu, puis attends 30 secondes. |
+| **Un émulateur ne lance pas le jeu** | Page Émulateurs, « Modifier », puis vérifie les réglages de lancement. |
+| **Le PC ne s’éteint pas depuis la télé** | Active « Veille et arrêt » dans la page Ce PC. |

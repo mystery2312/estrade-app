@@ -1,0 +1,164 @@
+# Estrade-Anleitung
+
+## Was du brauchst
+
+Ein Windows-PC und ein Android-Fernseher im selben Netzwerk genügen: Der Assistent installiert den Rest.
+
+|   |   |
+| --- | --- |
+| **PC** | Windows 10 oder 11, mit einer aktuellen Grafikkarte von NVIDIA, AMD oder Intel. |
+| **Fernseher** | Android TV oder Google TV: Fernseher, Chromecast mit Google TV, Android-Box oder Fire TV. |
+| **Controller** | Xbox, PlayStation, Nintendo oder andere, per USB angeschlossen oder per Bluetooth mit dem Fernseher gekoppelt, nicht mit dem PC. |
+| **Netzwerk** | Der PC am besten per Kabel, der Fernseher per Kabel oder über 5-GHz-WLAN. |
+
+## Den Assistenten auf dem PC installieren
+
+Der Assistent ist eine einzige Datei, Estrade-PC.exe, ohne Installation.
+
+1. Lade Estrade-PC.exe von der Startseite der Website herunter.
+2. Starte sie. Zeigt Windows „Der Computer wurde durch Windows geschützt“, klicke auf „Weitere Informationen“ und dann auf „Trotzdem ausführen“.
+3. Folge dem Bildschirm „Diesen PC einrichten“: Der Assistent installiert und startet Sunshine, das Programm, das das Bild zum Fernseher schickt.
+4. Wähle einen Benutzernamen und ein Passwort, um den Zugang zu Sunshine zu schützen. Sie bleiben auf diesem PC.
+5. Aktiviere die Controller, wenn der Assistent es anbietet: Er installiert den kostenlosen Treiber ViGEmBus.
+
+Der Assistent hat vier Seiten: Dieser PC (Status, Ruhezustand und Herunterfahren, Hilfe), Meine Spiele, Emulatoren und Mein TV (Koppeln).
+
+## Die App auf dem Fernseher installieren
+
+Die App wird mit der kostenlosen App Downloader und einem Code installiert, der sich nie ändert.
+
+1. Installiere auf dem Fernseher Downloader (von AFTVnews) aus dem Play Store.
+2. Öffne Downloader und gib den Code ein 8406945.
+3. Android fragt, ob Downloader Apps installieren darf: Erlaube es, nur einmal.
+4. Installiere Estrade und öffne es über den Startbildschirm des Fernsehers.
+
+Der Code liefert immer die neueste Version. Danach aktualisiert sich die App von selbst.
+
+## Fernseher und PC koppeln
+
+Das Koppeln geschieht einmal, mit einem vierstelligen Code auf dem Fernseher.
+
+1. Öffne Estrade auf dem Fernseher: Es sucht den PC im Netzwerk.
+2. Wähle den PC und dann „Code anzeigen“.
+3. Öffne auf dem PC die Seite Mein TV des Assistenten, gib die 4 Ziffern ein und klicke auf „Koppeln“.
+
+Findet der Fernseher den PC nicht, wähle „PC über seine Adresse hinzufügen“ und gib die Adresse von der Seite Mein TV ein.
+
+Schlägt das Koppeln fehl, klicke auf der Seite Mein TV auf „Freigeben“ und lass einen neuen Code anzeigen.
+
+## PC-Spiele hinzufügen
+
+Spiele von Steam, Epic und GOG werden automatisch gefunden: Wähle einfach aus, welche auf dem Fernseher erscheinen.
+
+1. Öffne die Seite Meine Spiele des Assistenten.
+2. Klicke auf ein Spiel, um es zum Fernseher hinzuzufügen oder zu entfernen. Spiele auf dem Fernseher sind gelb umrandet.
+3. Für ein anderes Spiel klicke auf „.exe hinzufügen“ und wähle sein Programm.
+
+Der Fernseher liest die Liste alle 30 Sekunden neu ein, oder wenn du ihn wieder öffnest. Über die Taste Optionen eines Spiels kannst du es anheften, ausblenden oder ihm eigene Bildeinstellungen geben.
+
+## Emulatoren
+
+Über fünfundzwanzig Emulatoren werden erkannt: Estrade kennt ihre Dateitypen und die Optionen, die ein Spiel im Vollbild starten. Die Liste steht auf der Startseite der Website.
+
+1. Klicke auf der Seite Emulatoren des Assistenten auf „Emulator hinzufügen“.
+2. Wähle das .exe-Programm des Emulators und dann den Ordner deiner Spiele. Für RetroArch wähle auch einen Core.
+3. Klicke auf „Speichern“ und füge die Spiele dann unter Meine Spiele zum Fernseher hinzu.
+
+Die Emulatoren für PS4, PS5 und Xbox One sind experimentell: Sie starten noch wenige Spiele. Für einen unbekannten Emulator gib seine Dateitypen und Optionen unter „Starteinstellungen“ an.
+
+Richte die Controller einmal in jedem Emulator ein und wähle einen Xbox-Controller (XInput). Bevorzuge „randloses Fenster“ statt exklusivem Vollbild.
+
+## Cover
+
+Der Assistent sucht selbst ein Cover für jedes Spiel, das zum Fernseher hinzugefügt wird.
+
+- Ein Bild mit demselben Namen neben dem Spiel hat Vorrang, zum Beispiel Mario.png für Mario.sfc.
+- Bei Modulspielen findet der Fingerabdruck der Datei das richtige Cover, auch wenn die Datei falsch benannt ist.
+- Sonst wird der Name des Spiels in den großen Cover-Bibliotheken gesucht, dann bei Steam.
+
+Ohne Cover fahre in Meine Spiele mit der Maus über das Spiel und klicke auf den Stift, um ein Bild zu wählen.
+
+## Mit dem Controller spielen
+
+In den Menüs von Estrade bestätigt jeder Controller mit seiner eigenen Taste, und die Tasten unten im Bild folgen dem benutzten Controller.
+
+| Aktion | Xbox | PlayStation | Nintendo | Fernbedienung |
+| --- | --- | --- | --- | --- |
+| **Bestätigen** | A | ✕ | A (B im Xbox-Modus) | OK |
+| **Zurück** | B | ○ | B (A im Xbox-Modus) | Zurück |
+| **Spieloptionen** | Y | △ | X | OK lange drücken |
+| **Estrade-Menü im Spiel** | Menü + Ansicht | Options + Share | + und − | Zurück |
+
+Das Estrade-Menü im Spiel öffnet sich, wenn du beide Tasten gedrückt hältst. Damit kehrst du zum Startbildschirm zurück, ohne das Spiel zu schließen, beendest das Spiel oder schickst die Xbox-Taste, Esc oder Alt + Tab an den PC.
+
+Xbox-Modus, standardmäßig aktiv: Der PC sieht alle Controller als Xbox-Controller, und die Menüs von Estrade machen es genauso. Angezeigt werden die Tasten eines Xbox-Controllers, und die untere Taste bestätigt, B bei einem Nintendo-Controller.
+
+Im Spiel entscheidet das Spiel über die Tasten. „A/B und X/Y tauschen“ in den Einstellungen des Fernsehers tauscht die Tasten für das Spiel; im Xbox-Modus folgen auch die Menüs.
+
+Jeder Controller wird ein Spieler, vier bei den meisten Spielen. „Controller-Test“ in den Einstellungen prüft die Tasten oder belegt sie neu.
+
+## Einstellungen und Netzwerk
+
+Starte in den Einstellungen des Fernsehers „Verbindung testen“ und dann „Übernehmen“: Estrade wählt die Auflösung und Bitrate, die flüssig bleiben.
+
+Die Einstellungen bieten auch Bilder pro Sekunde, Videoformat, den Vorrang zwischen Reaktion und Flüssigkeit, HDR, Audioausgabe sowie Musik und Klänge des Startbildschirms.
+
+Für ein stabiles Bild: der PC per Netzwerkkabel, der Fernseher per Kabel oder über 5-GHz-WLAN, und keine großen Downloads während des Spielens.
+
+## Den PC steuern
+
+Über das Menü Meine PCs auf dem Fernseher kannst du den PC einschalten, in den Ruhezustand versetzen oder herunterfahren.
+
+- Ruhezustand und Herunterfahren: einmal auf der Seite Dieser PC des Assistenten aktivieren.
+- Einschalten: Das Aufwecken über das Netzwerk (Wake-on-LAN) muss auf dem PC aktiviert sein.
+- PC-Modus: dieselbe Bibliothek im Vollbild auf dem PC, um dort mit dem Controller zu spielen.
+- Das Symbol neben der Windows-Uhr öffnet den PC-Modus, beendet das Streaming oder startet den Assistenten mit Windows.
+
+Während eines vom Fernseher gestarteten Spiels verdeckt ein Vorhang den Windows-Desktop. Öffnet sich ein Spiel langsam, etwa auf einer alten Festplatte, warte: Es kommt nach vorn, sobald sein Fenster aufgeht.
+
+## Updates
+
+App und Assistent aktualisieren sich selbst. Von Hand suchen: „Nach Update suchen“ in den Einstellungen des Fernsehers oder unter der Versionsnummer im Assistenten.
+
+## Batocera
+
+Ein Batocera-PC kann den Windows-PC ersetzen. Diese Version ist neu und noch experimentell.
+
+Du brauchst einen normalen PC, Internet für die Installation und 400 MB freien Speicher. Raspberry Pi und ARM-Handhelds werden nicht unterstützt.
+
+1. Drücke in Batocera F1 auf der Tastatur, öffne Applications und dann xterm. Über das Netzwerk verbindest du dich per SSH.
+2. Gib diese Zeile ein und warte, bis sie fertig ist: `curl -sL https://estrade-gaming.duckdns.org/batocera.sh | bash`
+3. Öffne die angezeigte Adresse im Browser eines PCs, Tablets oder Handys im selben Netzwerk und gib den 6-stelligen Zugangscode ein.
+4. Wähle unter Meine Spiele die Spiele für den Fernseher. Deine Batocera-Favoriten haben eine eigene Ansicht.
+5. Gib unter Mein TV die 4 Ziffern ein, die Estrade auf dem Fernseher anzeigt.
+
+Die Einrichtungsseite dient nur dazu, Spiele auszuwählen, den Fernseher zu koppeln und Updates zu installieren. Gespielt wird ganz am Fernseher.
+
+- Zugangscode vergessen: Klicke auf der Seite auf die Schaltfläche, die den Code auf dem Batocera-Bildschirm anzeigt.
+- Neue Spiele in Batocera hinzugefügt: Öffne Meine Spiele und klicke auf die Schaltfläche zum Aktualisieren.
+- Der Fernseher findet Batocera nicht: Füge einen PC über seine Adresse hinzu und gib die Adresse aus Mein TV ein.
+- Schwarzes oder verzögertes Bild: Starte das Spiel vom Fernseher und lade dann den Bericht auf der Seite zu diesem Gerät herunter.
+
+Lass einen Bildschirm am Batocera-PC angeschlossen: Sein Bild geht an den Fernseher. Trenne auch Controller, die mit diesem PC verbunden sind, sonst können sie den Platz von Spieler 1 einnehmen.
+
+Um alles zu entfernen, gib dieselbe Zeile ein und ergänze `-s enlever` am Ende. Deine Spiele bleiben unberührt.
+
+## Auf dem Handy spielen
+
+Dieselbe App lässt sich auf einem Android-Handy installieren. Sie bleibt im Querformat und zeigt im Spiel einen Touch-Controller.
+
+- Verbinde einen echten Controller per Bluetooth oder USB: Der Touch-Controller verschwindet und kommt zurück, wenn du ihn trennst.
+- Das Zahnrad oben links öffnet das Spielmenü. Mit „Touch-Tasten anordnen“ kannst du sie verschieben und ihre Größe ändern.
+
+## Fehlerbehebung
+
+| Problem | Was tun |
+| --- | --- |
+| **Der Fernseher findet den PC nicht** | Prüfe auf der Seite Dieser PC, ob Sunshine läuft und ob beide Geräte im selben Netzwerk sind. Sonst füge den PC über seine Adresse hinzu. |
+| **Das Koppeln schlägt fehl** | Seite Mein TV, „Freigeben“, dann ein neuer Code. |
+| **Schwarzes oder verzögertes Bild** | Stelle das Spiel auf „randloses Fenster“ auf dem Hauptbildschirm. Sonst starte das Spiel vom Fernseher aus und dann „Bericht kopieren“ auf der Seite Dieser PC. |
+| **Das Bild ruckelt** | „Verbindung testen“ auf dem Fernseher, dann „Übernehmen“. Senke die Bitrate oder nutze ein Kabel. |
+| **Controller ohne Wirkung in einem Steam-Spiel** | Seite Dieser PC, „Schritte ansehen“. |
+| **Ein neues Spiel erscheint nicht** | Meine Spiele, „Aktualisieren“, klicke auf das Spiel und warte 30 Sekunden. |
+| **Ein Emulator startet das Spiel nicht** | Seite Emulatoren, „Bearbeiten“, dann die Starteinstellungen prüfen. |
+| **Der PC lässt sich nicht vom Fernseher aus herunterfahren** | Aktiviere „Ruhezustand und Herunterfahren“ auf der Seite Dieser PC. |

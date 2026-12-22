@@ -1,0 +1,164 @@
+# Estrade guide
+
+## What you need
+
+A Windows PC and an Android TV on the same network are enough: the assistant installs the rest.
+
+|   |   |
+| --- | --- |
+| **PC** | Windows 10 or 11, with a recent NVIDIA, AMD or Intel graphics card. |
+| **TV** | Android TV or Google TV: a TV, Chromecast with Google TV, Android box or Fire TV. |
+| **Controllers** | Xbox, PlayStation, Nintendo or other, plugged in by USB or paired by Bluetooth to the TV, not the PC. |
+| **Network** | The PC preferably wired, the TV wired or on 5 GHz Wi-Fi. |
+
+## Install the assistant on the PC
+
+The assistant is a single file, Estrade-PC.exe, with nothing to install.
+
+1. Download Estrade-PC.exe from the site’s home page.
+2. Run it. If Windows shows “Windows protected your PC”, click “More info”, then “Run anyway”.
+3. Follow the “Let’s set up this PC” screen: the assistant installs and starts Sunshine, the program that sends the picture to the TV.
+4. Choose a username and password to protect access to Sunshine. They stay on this PC.
+5. Turn on controllers when the assistant offers: it installs the free ViGEmBus driver.
+
+The assistant has four pages: This PC (status, sleep and shutdown, help), My games, Emulators and My TV (pairing).
+
+## Install the app on the TV
+
+The app installs with the free Downloader app and a code that never changes.
+
+1. On the TV, install Downloader (by AFTVnews) from the Play Store.
+2. Open Downloader and type the code 8406945.
+3. Android asks to allow Downloader to install apps: accept, just once.
+4. Install Estrade, then open it from the TV’s home screen.
+
+The code always gives the latest version. After that, the app updates itself.
+
+## Pair the TV and the PC
+
+Pairing happens once, with a 4-digit code shown on the TV.
+
+1. Open Estrade on the TV: it looks for the PC on the network.
+2. Choose the PC, then “Show the code”.
+3. On the PC, open the assistant’s My TV page, copy the 4 digits and click “Pair”.
+
+If the TV does not find the PC, choose “Add a PC by its address” and type the address shown on the My TV page.
+
+If pairing fails, click “Unblock” on the My TV page, then show a new code.
+
+## Add PC games
+
+Steam, Epic and GOG games are found automatically: just choose which ones to show on the TV.
+
+1. Open the assistant’s My games page.
+2. Click a game to add it to the TV or remove it. Games on the TV are outlined in yellow.
+3. For any other game, click “Add an .exe” and choose its program.
+
+The TV reloads the list every 30 seconds, or when you reopen it. On the TV, a game’s Options button lets you pin it, hide it or give it its own picture settings.
+
+## Emulators
+
+More than twenty-five emulators are recognised: Estrade knows their file types and the options that start a game in full screen. The list is on the site’s home page.
+
+1. On the assistant’s Emulators page, click “Add an emulator”.
+2. Choose the emulator’s .exe program, then your games folder. For RetroArch, also choose a core.
+3. Click “Save”, then add the games to the TV in My games.
+
+The PS4, PS5 and Xbox One emulators are experimental: they still start few games. For an unknown emulator, enter its file types and options in “Launch settings”.
+
+Set up controllers once in each emulator, choosing an Xbox controller (XInput). Prefer “borderless windowed” to exclusive full screen.
+
+## Covers
+
+The assistant looks for a cover for each game added to the TV by itself.
+
+- A picture with the same name next to the game comes first, for example Mario.png for Mario.sfc.
+- For cartridge games, the file’s fingerprint finds the right cover even if the file is badly named.
+- Otherwise, the game’s name is searched in the large cover libraries, then on Steam.
+
+With no cover, hover over the game in My games and click the pencil to choose a picture.
+
+## Playing with a controller
+
+In Estrade’s menus, each controller confirms with its own button, and the buttons shown at the bottom of the screen follow the controller in use.
+
+| Action | Xbox | PlayStation | Nintendo | Remote |
+| --- | --- | --- | --- | --- |
+| **Confirm** | A | ✕ | A (B in Xbox mode) | OK |
+| **Back** | B | ○ | B (A in Xbox mode) | Back |
+| **Game options** | Y | △ | X | Long press on OK |
+| **Estrade in-game menu** | Menu + View | Options + Share | + and − | Back |
+
+The Estrade in-game menu opens by holding both buttons. It lets you go back to the home screen without closing the game, quit the game, or send the Xbox button, Esc or Alt + Tab to the PC.
+
+Xbox mode, on by default: the PC sees every controller as an Xbox controller, and Estrade’s menus do the same. The buttons shown are an Xbox controller’s, and the bottom button confirms, B on a Nintendo controller.
+
+In a game, the game decides what the buttons do. “Swap A/B and X/Y”, in the TV settings, swaps the buttons for the game; in Xbox mode, the menus follow too.
+
+Each controller becomes a player, four for most games. “Controller test”, in the settings, checks the buttons or reassigns them.
+
+## Settings and network
+
+In the TV settings, run “Test the connection”, then “Apply”: Estrade picks the resolution and bitrate that stay smooth.
+
+The settings also offer frames per second, video format, the balance between responsiveness and smoothness, HDR, audio output, and the home screen’s music and sounds.
+
+For a steady picture: the PC on a network cable, the TV wired or on 5 GHz Wi-Fi, and no big downloads while playing.
+
+## Control the PC
+
+From the TV’s My PCs menu, you can turn the PC on, put it to sleep or shut it down.
+
+- Sleep and shutdown: turn on once in the assistant’s This PC page.
+- Turning on: wake over the network (Wake-on-LAN) must be enabled on the PC.
+- PC mode: the same library in full screen on the PC, to play there with a controller.
+- The icon next to the Windows clock opens PC mode, stops streaming or starts the assistant with Windows.
+
+During a game started from the TV, a curtain hides the Windows desktop. If a game is slow to open, for example on an old hard drive, wait: it comes to the front as soon as its window opens.
+
+## Updates
+
+The app and the assistant update themselves. To check by hand: “Check for updates” in the TV settings, or under the version number in the assistant.
+
+## Batocera
+
+A Batocera PC can replace the Windows PC. This version is new and still experimental.
+
+You need a regular PC, Internet for the installation and 400 MB of free space. Raspberry Pi and ARM handhelds are not supported.
+
+1. In Batocera, press F1 on the keyboard, open Applications, then xterm. Over the network, connect with SSH.
+2. Type this line and wait for it to finish: `curl -sL https://estrade-gaming.duckdns.org/batocera.sh | bash`
+3. In the browser of a PC, tablet or phone on the same network, open the address shown and enter the 6-digit access code.
+4. In My games, choose the games for the TV. Your Batocera favourites have their own view.
+5. In My TV, enter the 4 digits Estrade shows on the TV.
+
+The setup page is only for choosing games, pairing the TV and installing updates. To play, everything happens on the TV.
+
+- Forgot the access code: on the page, click the button that shows the code on the Batocera screen.
+- New games added in Batocera: open My games and click the refresh button.
+- The TV can’t find Batocera: choose to add a PC by its address and type the address shown in My TV.
+- Black or delayed picture: start the game from the TV, then download the report from the page about this machine.
+
+Keep a screen connected to the Batocera PC: its picture is what goes to the TV. Also unplug any controllers connected to that PC, otherwise they may take the first player’s place.
+
+To remove everything, type the same line and add `-s enlever` at the end. Your games are not touched.
+
+## Playing on a phone
+
+The same app installs on an Android phone. It stays in landscape and shows a touch controller during the game.
+
+- Connect a real controller, by Bluetooth or USB: the touch controller disappears, and comes back when you disconnect it.
+- The gear at the top left opens the game menu. “Move the touch buttons” lets you move and resize them.
+
+## Troubleshooting
+
+| Problem | What to do |
+| --- | --- |
+| **The TV does not find the PC** | Check that Sunshine is running, on the This PC page, and that both devices are on the same network. Otherwise, add the PC by its address. |
+| **Pairing fails** | My TV page, “Unblock”, then a new code. |
+| **Black or lagging picture** | Set the game to “borderless windowed” on the main display. Otherwise, start the game from the TV, then “Copy the report” on the This PC page. |
+| **The picture stutters** | “Test the connection” on the TV, then “Apply”. Lower the bitrate or switch to a cable. |
+| **Controller does nothing in a Steam game** | This PC page, “See the steps”. |
+| **A new game does not appear** | My games, “Refresh”, click the game, then wait 30 seconds. |
+| **An emulator does not start the game** | Emulators page, “Edit”, then check the launch settings. |
+| **The PC does not shut down from the TV** | Turn on “Sleep and shutdown” on the This PC page. |

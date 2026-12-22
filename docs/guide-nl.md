@@ -1,0 +1,164 @@
+# Handleiding van Estrade
+
+## Wat je nodig hebt
+
+Een Windows-pc en een Android-tv op hetzelfde netwerk volstaan: de assistent installeert de rest.
+
+|   |   |
+| --- | --- |
+| **PC** | Windows 10 of 11, met een recente videokaart van NVIDIA, AMD of Intel. |
+| **Tv** | Android TV of Google TV: tv, Chromecast met Google TV, Android-box of Fire TV. |
+| **Controllers** | Xbox, PlayStation, Nintendo of andere, via USB aangesloten of via Bluetooth gekoppeld aan de tv, niet aan de pc. |
+| **Netwerk** | De pc bij voorkeur bekabeld, de tv bekabeld of op 5 GHz-wifi. |
+
+## De assistent op de pc installeren
+
+De assistent is één bestand, Estrade-PC.exe, zonder installatie.
+
+1. Download Estrade-PC.exe via de startpagina van de site.
+2. Start het. Toont Windows ‘Windows heeft uw pc beschermd’, klik dan op ‘Meer informatie’ en daarna op ‘Toch uitvoeren’.
+3. Volg het scherm ‘Deze pc klaarmaken’: de assistent installeert en start Sunshine, het programma dat het beeld naar de tv stuurt.
+4. Kies een gebruikersnaam en een wachtwoord om de toegang tot Sunshine te beveiligen. Ze blijven op deze pc.
+5. Schakel de controllers in wanneer de assistent dat voorstelt: hij installeert het gratis stuurprogramma ViGEmBus.
+
+De assistent heeft vier pagina’s: Deze pc (status, slaapstand en uitschakelen, hulp), Mijn games, Emulators en Mijn tv (koppelen).
+
+## De app op de tv installeren
+
+De app installeer je met de gratis app Downloader en een code die nooit verandert.
+
+1. Installeer op de tv Downloader (van AFTVnews) via de Play Store.
+2. Open Downloader en typ de code 8406945.
+3. Android vraagt of Downloader apps mag installeren: sta het toe, één keer.
+4. Installeer Estrade en open het via het startscherm van de tv.
+
+De code geeft altijd de nieuwste versie. Daarna werkt de app zichzelf bij.
+
+## De tv en de pc koppelen
+
+Koppelen gebeurt één keer, met een code van 4 cijfers op de tv.
+
+1. Open Estrade op de tv: het zoekt de pc op het netwerk.
+2. Kies de pc en daarna ‘Code tonen’.
+3. Open op de pc de pagina Mijn tv van de assistent, neem de 4 cijfers over en klik op ‘Koppelen’.
+
+Vindt de tv de pc niet, kies dan ‘Pc toevoegen via adres’ en typ het adres dat op de pagina Mijn tv staat.
+
+Mislukt het koppelen, klik dan op ‘Deblokkeren’ op de pagina Mijn tv en toon een nieuwe code.
+
+## Pc-games toevoegen
+
+Steam-, Epic- en GOG-games worden vanzelf gevonden: kies gewoon welke je op de tv wilt zien.
+
+1. Open de pagina Mijn games van de assistent.
+2. Klik op een game om hem aan de tv toe te voegen of te verwijderen. Games op de tv hebben een gele rand.
+3. Voor een andere game klik je op ‘.exe toevoegen’ en kies je het programma.
+
+De tv leest de lijst elke 30 seconden opnieuw, of wanneer je hem opnieuw opent. Op de tv kun je een game via de knop Opties vastzetten, verbergen of eigen beeldinstellingen geven.
+
+## Emulators
+
+Meer dan vijfentwintig emulators worden herkend: Estrade kent hun bestandstypen en de opties die een game op volledig scherm starten. De lijst staat op de startpagina van de site.
+
+1. Klik op de pagina Emulators van de assistent op ‘Emulator toevoegen’.
+2. Kies het .exe-programma van de emulator en daarna de map met je games. Kies voor RetroArch ook een core.
+3. Klik op ‘Opslaan’ en voeg de games daarna in Mijn games aan de tv toe.
+
+De emulators voor PS4, PS5 en Xbox One zijn experimenteel: ze starten nog maar weinig games. Geef voor een onbekende emulator de bestandstypen en opties op bij ‘Startinstellingen’.
+
+Stel de controllers één keer in elke emulator in en kies een Xbox-controller (XInput). Kies liever ‘randloos venster’ dan exclusief volledig scherm.
+
+## Covers
+
+De assistent zoekt zelf een cover voor elke game die je aan de tv toevoegt.
+
+- Een afbeelding met dezelfde naam naast de game gaat voor, bijvoorbeeld Mario.png voor Mario.sfc.
+- Voor cartridgegames vindt de vingerafdruk van het bestand de juiste cover, ook als het bestand een verkeerde naam heeft.
+- Anders wordt de naam van de game gezocht in de grote coverbibliotheken en daarna op Steam.
+
+Zonder cover beweeg je de muis over de game in Mijn games en klik je op het potlood om een afbeelding te kiezen.
+
+## Spelen met een controller
+
+In de menu’s van Estrade bevestigt elke controller met zijn eigen knop, en de knoppen onder in beeld volgen de gebruikte controller.
+
+| Actie | Xbox | PlayStation | Nintendo | Afstandsbediening |
+| --- | --- | --- | --- | --- |
+| **Bevestigen** | A | ✕ | A (B in Xbox-modus) | OK |
+| **Terug** | B | ○ | B (A in Xbox-modus) | Terug |
+| **Game-opties** | Y | △ | X | Lang op OK drukken |
+| **Estrade-menu tijdens het spel** | Menu + Weergave | Options + Share | + en − | Terug |
+
+Het Estrade-menu tijdens het spel open je door beide knoppen ingedrukt te houden. Je kunt er terug naar het startscherm zonder de game te sluiten, de game afsluiten, of de Xbox-knop, Esc of Alt + Tab naar de pc sturen.
+
+Xbox-modus, standaard aan: de pc ziet alle controllers als Xbox-controllers, en de menu’s van Estrade doen hetzelfde. De getoonde knoppen zijn die van een Xbox-controller, en de onderste knop bevestigt, B op een Nintendo-controller.
+
+In een game bepaalt de game wat de knoppen doen. ‘A/B en X/Y omwisselen’, in de instellingen van de tv, wisselt de knoppen voor de game; in Xbox-modus volgen de menu’s ook.
+
+Elke controller wordt een speler, vier voor de meeste games. ‘Controllertest’, in de instellingen, controleert de knoppen of wijst ze opnieuw toe.
+
+## Instellingen en netwerk
+
+Start in de instellingen van de tv ‘Verbinding testen’ en daarna ‘Toepassen’: Estrade kiest de resolutie en bitrate die vloeiend blijven.
+
+De instellingen bieden ook beelden per seconde, videoformaat, de voorrang tussen reactiesnelheid en vloeiendheid, HDR, audio-uitvoer, en de muziek en geluiden van het startscherm.
+
+Voor een stabiel beeld: de pc met een netwerkkabel, de tv bekabeld of op 5 GHz-wifi, en geen grote downloads tijdens het spelen.
+
+## De pc bedienen
+
+Via het menu Mijn pc’s op de tv kun je de pc aanzetten, in slaapstand zetten of uitschakelen.
+
+- Slaapstand en uitschakelen: één keer inschakelen op de pagina Deze pc van de assistent.
+- Aanzetten: wekken via het netwerk (Wake-on-LAN) moet op de pc ingeschakeld zijn.
+- Pc-modus: dezelfde bibliotheek op volledig scherm op de pc, om daar met een controller te spelen.
+- Het pictogram bij de klok van Windows opent de pc-modus, stopt het streamen of start de assistent met Windows.
+
+Tijdens een game die vanaf de tv is gestart, verbergt een gordijn het Windows-bureaublad. Opent een game traag, bijvoorbeeld op een oude harde schijf, wacht dan: hij komt naar voren zodra zijn venster opent.
+
+## Updates
+
+De app en de assistent werken zichzelf bij. Handmatig zoeken: ‘Naar update zoeken’ in de instellingen van de tv, of onder het versienummer in de assistent.
+
+## Batocera
+
+Een Batocera-pc kan de Windows-pc vervangen. Deze versie is nieuw en nog experimenteel.
+
+Je hebt een gewone pc nodig, internet voor de installatie en 400 MB vrije ruimte. Raspberry Pi en ARM-handhelds werken niet.
+
+1. Druk in Batocera op F1, open Applications en dan xterm. Via het netwerk maak je verbinding met SSH.
+2. Typ deze regel en wacht tot het klaar is: `curl -sL https://estrade-gaming.duckdns.org/batocera.sh | bash`
+3. Open het getoonde adres in de browser van een pc, tablet of telefoon op hetzelfde netwerk en voer de toegangscode van 6 cijfers in.
+4. Kies in Mijn games de games voor de tv. Je Batocera-favorieten hebben een eigen weergave.
+5. Voer in Mijn tv de 4 cijfers in die Estrade op de tv toont.
+
+De instelpagina is alleen om games te kiezen, de tv te koppelen en updates te installeren. Spelen doe je helemaal op de tv.
+
+- Toegangscode vergeten: klik op de pagina op de knop die de code op het Batocera-scherm toont.
+- Nieuwe games toegevoegd in Batocera: open Mijn games en klik op de knop om te vernieuwen.
+- De tv vindt Batocera niet: kies om een pc via het adres toe te voegen en typ het adres uit Mijn tv.
+- Zwart of vertraagd beeld: start de game vanaf de tv en download daarna het rapport op de pagina over deze machine.
+
+Laat een scherm aangesloten op de Batocera-pc: dat beeld gaat naar de tv. Koppel ook controllers los die met die pc verbonden zijn, anders kunnen ze de plaats van speler 1 innemen.
+
+Om alles te verwijderen typ je dezelfde regel met `-s enlever` aan het einde. Je games blijven staan.
+
+## Spelen op een telefoon
+
+Dezelfde app werkt op een Android-telefoon. Ze blijft liggend en toont tijdens het spel een aanraakcontroller.
+
+- Sluit een echte controller aan via Bluetooth of USB: de aanraakcontroller verdwijnt en komt terug als je hem loskoppelt.
+- Het tandwiel linksboven opent het spelmenu. Met ‘Aanraakknoppen verplaatsen’ kun je ze verplaatsen en de grootte wijzigen.
+
+## Problemen oplossen
+
+| Probleem | Wat te doen |
+| --- | --- |
+| **De tv vindt de pc niet** | Controleer op de pagina Deze pc dat Sunshine draait, en dat beide apparaten op hetzelfde netwerk zitten. Voeg anders de pc toe via zijn adres. |
+| **Koppelen mislukt** | Pagina Mijn tv, ‘Deblokkeren’, daarna een nieuwe code. |
+| **Zwart of vertraagd beeld** | Zet de game op ‘randloos venster’ op het hoofdscherm. Start anders de game vanaf de tv en klik daarna op ‘Rapport kopiëren’ op de pagina Deze pc. |
+| **Het beeld hapert** | ‘Verbinding testen’ op de tv, daarna ‘Toepassen’. Verlaag de bitrate of gebruik een kabel. |
+| **Controller werkt niet in een Steam-game** | Pagina Deze pc, ‘Stappen bekijken’. |
+| **Een nieuwe game verschijnt niet** | Mijn games, ‘Vernieuwen’, klik op de game en wacht 30 seconden. |
+| **Een emulator start de game niet** | Pagina Emulators, ‘Wijzigen’, en controleer daarna de startinstellingen. |
+| **De pc schakelt niet uit vanaf de tv** | Schakel ‘Slaapstand en uitschakelen’ in op de pagina Deze pc. |
