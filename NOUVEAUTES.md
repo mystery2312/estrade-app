@@ -1,5 +1,9 @@
 # Nouveautés
 
+## App 1.10.0 · Assistant 2.9.1 · Batocera 1.0.2
+
+- **Assistant Windows** : la liste des émulateurs ne déborde plus du menu de gauche.
+
 ## App 1.10.0 · Assistant 2.9.0 · Batocera 1.0.2
 
 - **« Ça saccade ? »** dans le menu du jeu : dit si le problème vient du réseau, du PC ou de l'appareil, et propose un remède.
