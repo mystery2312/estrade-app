@@ -60,6 +60,17 @@ La tele vuelve a leer la lista cada 30 segundos, o cuando la vuelves a abrir. En
 
 Reconoce más de veinticinco emuladores: Estrade conoce sus tipos de archivo y las opciones que inician un juego a pantalla completa. La lista está en la página principal del sitio.
 
+Para las consolas más habituales, el asistente instala el emulador y crea la carpeta de juegos.
+
+1. En la página Emuladores, haz clic en «Instalar emuladores», marca tus consolas y pulsa «Instalar».
+2. Pon tus juegos en su carpeta: el botón «Carpeta» la abre.
+3. Haz clic en «Abrir» para configurar tu mando una vez y elegir la BIOS de tu propia consola si el emulador la pide.
+4. Añade los juegos a la tele en Mis juegos.
+
+¿Ya tienes tus juegos guardados? «Buscar en una carpeta» reconoce las consolas y enlaza cada carpeta sin mover tus archivos.
+
+Para un emulador que ya tienes o que no está en la lista:
+
 1. En la página Emuladores del asistente, haz clic en «Añadir un emulador».
 2. Elige el programa .exe del emulador y luego la carpeta de tus juegos. Para RetroArch, elige también un núcleo.
 3. Haz clic en «Guardar» y luego añade los juegos a la tele en Mis juegos.
@@ -100,6 +111,10 @@ Cada mando se convierte en un jugador, cuatro en la mayoría de los juegos. «Pr
 ## Ajustes y red
 
 En los ajustes de la tele, inicia «Probar la conexión» y luego «Aplicar»: Estrade elige la resolución y la tasa de bits que siguen siendo fluidas.
+
+Durante la partida, «¿Va a tirones?» en el menú del juego dice si el problema es la red, el PC o este dispositivo, y propone una solución.
+
+La tasa de bits automática la baja si la red pierde muchas imágenes: la imagen se corta unos segundos y el juego sigue. Se desactiva en los ajustes de la tele.
 
 Los ajustes también ofrecen las imágenes por segundo, el formato de vídeo, la prioridad entre respuesta y fluidez, el HDR, la salida de audio, y la música y los sonidos del inicio.
 
@@ -157,8 +172,10 @@ La misma app se instala en un móvil Android. Se queda en horizontal y muestra u
 | **La tele no encuentra el PC** | Comprueba en la página Este PC que Sunshine funciona y que los dos aparatos están en la misma red. Si no, añade el PC por su dirección. |
 | **La vinculación falla** | Página Mi TV, «Desbloquear» y luego un código nuevo. |
 | **Imagen negra o con retraso** | Pon el juego en «ventana sin bordes» en la pantalla principal. Si no, inicia el juego desde la tele y luego «Copiar el informe» en la página Este PC. |
-| **La imagen va a saltos** | «Probar la conexión» en la tele y luego «Aplicar». Baja la tasa de bits o usa cable. |
+| **La imagen va a saltos** | Abre «¿Va a tirones?» en el menú del juego y sigue su consejo. Si no, «Probar la conexión» en los ajustes y luego «Aplicar». |
 | **El mando no responde en un juego de Steam** | Página Este PC, «Ver los pasos». |
 | **Un juego nuevo no aparece** | Mis juegos, «Actualizar», haz clic en el juego y espera 30 segundos. |
 | **Un emulador no inicia el juego** | Página Emuladores, «Modificar» y luego revisa los ajustes de inicio. |
 | **El PC no se apaga desde la tele** | Activa «Suspensión y apagado» en la página Este PC. |
+
+¿Mi problema no está en la lista? Descríbelo en GitHub, con una cuenta gratuita: [Informar de un error](https://github.com/mystery2312/estrade-app/issues/new/choose). El mensaje es público: no incluyas contraseñas ni datos personales.

@@ -1,5 +1,12 @@
 # Nouveautés
 
+## App 1.10.0 · Assistant 2.9.0 · Batocera 1.0.2
+
+- **« Ça saccade ? »** dans le menu du jeu : dit si le problème vient du réseau, du PC ou de l'appareil, et propose un remède.
+- **Débit automatique** : baisse si le réseau perd beaucoup d'images, puis remonte. L'image se coupe quelques secondes, le jeu continue. À désactiver dans les réglages si tu préfères.
+- **Installer des émulateurs** depuis l'assistant Windows : coche tes consoles, il télécharge chaque émulateur chez ses auteurs et crée un dossier de jeux. Ni jeu ni BIOS fourni.
+- **Chercher dans un dossier** : l'assistant reconnaît les consoles d'un dossier de jeux déjà rempli, sans déplacer tes fichiers.
+
 ## App 1.9.1 · Assistant 2.8.8 · Batocera 1.0.1
 
 - **Nouveau site** : https://estrade-gaming.duckdns.org. Les appareils déjà installés suivent tout seuls.

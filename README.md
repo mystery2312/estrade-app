@@ -29,13 +29,13 @@ Les mises à jour arrivent ensuite toutes seules.
 
 Guide complet : [Français](docs/guide-fr.md) · [English](docs/guide-en.md) · [Nederlands](docs/guide-nl.md) · [Deutsch](docs/guide-de.md) · [Español](docs/guide-es.md) · [Italiano](docs/guide-it.md)
 
-[Nouveautés](NOUVEAUTES.md) · [Site](https://estrade-gaming.duckdns.org) · [Signaler un problème](https://github.com/mystery2312/estrade-app/issues)
+[Nouveautés](NOUVEAUTES.md) · [Site](https://estrade-gaming.duckdns.org) · [Signaler un problème](https://github.com/mystery2312/estrade-app/issues/new/choose)
 
 ![Les jeux dans l'assistant Windows](img/fr/pc-jeux.webp)
 
 ## Licence
 
-Estrade est un logiciel libre, sous licence [GNU GPL version 3](LICENSE), sans garantie. L'app est fondée sur [Moonlight pour Android](https://github.com/moonlight-stream/moonlight-android) et utilise [Sunshine](https://github.com/LizardByte/Sunshine) sur le PC.
+Estrade est un logiciel libre, sous licence [GNU GPL version 3](LICENSE), sans garantie. L'app est fondée sur [Moonlight pour Android](https://github.com/moonlight-stream/moonlight-android) et utilise [Sunshine](https://github.com/SunshineStream/Sunshine) sur le PC.
 
 Ce dépôt ne contient que les versions et la documentation. [Le code source se télécharge sur le site](https://estrade-gaming.duckdns.org/estrade-source.tar.gz).
 

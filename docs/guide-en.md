@@ -60,6 +60,17 @@ The TV reloads the list every 30 seconds, or when you reopen it. On the TV, a ga
 
 More than twenty-five emulators are recognised: Estrade knows their file types and the options that start a game in full screen. The list is on the site’s home page.
 
+For the most common consoles, the assistant installs the emulator and creates the games folder.
+
+1. On the Emulators page, click “Install emulators”, tick your consoles, then “Install”.
+2. Put your games in their folder: the “Folder” button opens it.
+3. Click “Open” to set up your controller once, and to choose the BIOS from your own console if the emulator asks for one.
+4. Add the games to the TV in My games.
+
+Are your games already stored somewhere? “Search a folder” recognises the consoles and links each folder without moving your files.
+
+For an emulator you already have, or one that is not listed:
+
 1. On the assistant’s Emulators page, click “Add an emulator”.
 2. Choose the emulator’s .exe program, then your games folder. For RetroArch, also choose a core.
 3. Click “Save”, then add the games to the TV in My games.
@@ -100,6 +111,10 @@ Each controller becomes a player, four for most games. “Controller test”, in
 ## Settings and network
 
 In the TV settings, run “Test the connection”, then “Apply”: Estrade picks the resolution and bitrate that stay smooth.
+
+While playing, “Stuttering?” in the game menu tells you whether the problem is the network, the PC or this device, and suggests a fix.
+
+Automatic bitrate lowers the bitrate if the network drops many frames: the picture cuts out for a few seconds while the game keeps running. You can turn it off in the TV settings.
 
 The settings also offer frames per second, video format, the balance between responsiveness and smoothness, HDR, audio output, and the home screen’s music and sounds.
 
@@ -157,8 +172,10 @@ The same app installs on an Android phone. It stays in landscape and shows a tou
 | **The TV does not find the PC** | Check that Sunshine is running, on the This PC page, and that both devices are on the same network. Otherwise, add the PC by its address. |
 | **Pairing fails** | My TV page, “Unblock”, then a new code. |
 | **Black or lagging picture** | Set the game to “borderless windowed” on the main display. Otherwise, start the game from the TV, then “Copy the report” on the This PC page. |
-| **The picture stutters** | “Test the connection” on the TV, then “Apply”. Lower the bitrate or switch to a cable. |
+| **The picture stutters** | Open “Stuttering?” in the game menu and follow its advice. Otherwise, “Test the connection” in the settings, then “Apply”. |
 | **Controller does nothing in a Steam game** | This PC page, “See the steps”. |
 | **A new game does not appear** | My games, “Refresh”, click the game, then wait 30 seconds. |
 | **An emulator does not start the game** | Emulators page, “Edit”, then check the launch settings. |
 | **The PC does not shut down from the TV** | Turn on “Sleep and shutdown” on the This PC page. |
+
+My problem is not listed? Describe it on GitHub, with a free account: [Report a bug](https://github.com/mystery2312/estrade-app/issues/new/choose). The message is public: do not include passwords or personal information.

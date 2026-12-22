@@ -60,6 +60,17 @@ La TV rilegge l’elenco ogni 30 secondi, o quando la riapri. Sulla TV, il pulsa
 
 Riconosce oltre venticinque emulatori: Estrade conosce i loro tipi di file e le opzioni che avviano un gioco a schermo intero. L’elenco è nella pagina principale del sito.
 
+Per le console più comuni, l’assistente installa l’emulatore e crea la cartella dei giochi.
+
+1. Nella pagina Emulatori, fai clic su «Installa emulatori», spunta le tue console, poi «Installa».
+2. Metti i giochi nella loro cartella: il pulsante «Cartella» la apre.
+3. Fai clic su «Apri» per configurare il controller una volta e scegliere il BIOS della tua console, se l’emulatore lo chiede.
+4. Aggiungi i giochi alla TV in I miei giochi.
+
+Hai già i giochi da qualche parte? «Cerca in una cartella» riconosce le console e collega ogni cartella, senza spostare i tuoi file.
+
+Per un emulatore che hai già o che non è nell’elenco:
+
 1. Nella pagina Emulatori dell’assistente, fai clic su «Aggiungi un emulatore».
 2. Scegli il programma .exe dell’emulatore, poi la cartella dei tuoi giochi. Per RetroArch, scegli anche un core.
 3. Fai clic su «Salva», poi aggiungi i giochi alla TV in I miei giochi.
@@ -100,6 +111,10 @@ Ogni controller diventa un giocatore, quattro per la maggior parte dei giochi. �
 ## Impostazioni e rete
 
 Nelle impostazioni della TV, avvia «Prova la connessione», poi «Applica»: Estrade sceglie la risoluzione e il bitrate che restano fluidi.
+
+Durante la partita, «Va a scatti?» nel menu del gioco dice se il problema dipende dalla rete, dal PC o da questo dispositivo, e propone un rimedio.
+
+Il bitrate automatico si abbassa se la rete perde molte immagini: l’immagine si interrompe per qualche secondo e il gioco continua. Si disattiva nelle impostazioni della TV.
 
 Le impostazioni offrono anche i fotogrammi al secondo, il formato video, la priorità tra reattività e fluidità, l’HDR, l’uscita audio, e la musica e i suoni della schermata principale.
 
@@ -157,8 +172,10 @@ La stessa app si installa su un telefono Android. Resta in orizzontale e mostra 
 | **La TV non trova il PC** | Controlla nella pagina Questo PC che Sunshine sia in funzione e che i due dispositivi siano sulla stessa rete. Altrimenti, aggiungi il PC tramite indirizzo. |
 | **L’associazione non riesce** | Pagina La mia TV, «Sblocca», poi un nuovo codice. |
 | **Immagine nera o in ritardo** | Imposta il gioco su «finestra senza bordi» sullo schermo principale. Altrimenti, avvia il gioco dalla TV, poi «Copia il rapporto» nella pagina Questo PC. |
-| **L’immagine scatta** | «Prova la connessione» sulla TV, poi «Applica». Abbassa il bitrate o passa al cavo. |
+| **L’immagine scatta** | Apri «Va a scatti?» nel menu del gioco e segui il consiglio. Altrimenti, «Prova la connessione» nelle impostazioni, poi «Applica». |
 | **Controller senza effetto in un gioco Steam** | Pagina Questo PC, «Vedi i passaggi». |
 | **Un nuovo gioco non compare** | I miei giochi, «Aggiorna», fai clic sul gioco, poi aspetta 30 secondi. |
 | **Un emulatore non avvia il gioco** | Pagina Emulatori, «Modifica», poi controlla le impostazioni di avvio. |
 | **Il PC non si spegne dalla TV** | Attiva «Sospensione e spegnimento» nella pagina Questo PC. |
+
+Il mio problema non è nell’elenco? Descrivilo su GitHub, con un account gratuito: [Segnala un bug](https://github.com/mystery2312/estrade-app/issues/new/choose). Il messaggio è pubblico: non inserire password o dati personali.

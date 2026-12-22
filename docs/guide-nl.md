@@ -60,6 +60,17 @@ De tv leest de lijst elke 30 seconden opnieuw, of wanneer je hem opnieuw opent. 
 
 Meer dan vijfentwintig emulators worden herkend: Estrade kent hun bestandstypen en de opties die een game op volledig scherm starten. De lijst staat op de startpagina van de site.
 
+Voor de meest gebruikte consoles installeert de assistent de emulator en maakt hij de gamemap aan.
+
+1. Klik op de pagina Emulators op ‘Emulators installeren’, vink je consoles aan en klik op ‘Installeren’.
+2. Zet je games in hun map: de knop ‘Map’ opent die.
+3. Klik op ‘Openen’ om je controller één keer in te stellen, en het BIOS van je eigen console te kiezen als de emulator daarom vraagt.
+4. Voeg de games toe aan de tv in Mijn games.
+
+Staan je games al ergens? ‘In een map zoeken’ herkent de consoles en koppelt elke map, zonder je bestanden te verplaatsen.
+
+Voor een emulator die je al hebt of die niet in de lijst staat:
+
 1. Klik op de pagina Emulators van de assistent op ‘Emulator toevoegen’.
 2. Kies het .exe-programma van de emulator en daarna de map met je games. Kies voor RetroArch ook een core.
 3. Klik op ‘Opslaan’ en voeg de games daarna in Mijn games aan de tv toe.
@@ -100,6 +111,10 @@ Elke controller wordt een speler, vier voor de meeste games. ‘Controllertest�
 ## Instellingen en netwerk
 
 Start in de instellingen van de tv ‘Verbinding testen’ en daarna ‘Toepassen’: Estrade kiest de resolutie en bitrate die vloeiend blijven.
+
+Tijdens het spelen zegt ‘Hapert het?’ in het spelmenu of het aan het netwerk, de pc of dit apparaat ligt, met een oplossing.
+
+Automatische bitsnelheid verlaagt de bitsnelheid als het netwerk veel beelden verliest: het beeld valt een paar seconden weg terwijl het spel doorloopt. Je zet dit uit in de instellingen van de tv.
 
 De instellingen bieden ook beelden per seconde, videoformaat, de voorrang tussen reactiesnelheid en vloeiendheid, HDR, audio-uitvoer, en de muziek en geluiden van het startscherm.
 
@@ -157,8 +172,10 @@ Dezelfde app werkt op een Android-telefoon. Ze blijft liggend en toont tijdens h
 | **De tv vindt de pc niet** | Controleer op de pagina Deze pc dat Sunshine draait, en dat beide apparaten op hetzelfde netwerk zitten. Voeg anders de pc toe via zijn adres. |
 | **Koppelen mislukt** | Pagina Mijn tv, ‘Deblokkeren’, daarna een nieuwe code. |
 | **Zwart of vertraagd beeld** | Zet de game op ‘randloos venster’ op het hoofdscherm. Start anders de game vanaf de tv en klik daarna op ‘Rapport kopiëren’ op de pagina Deze pc. |
-| **Het beeld hapert** | ‘Verbinding testen’ op de tv, daarna ‘Toepassen’. Verlaag de bitrate of gebruik een kabel. |
+| **Het beeld hapert** | Open ‘Hapert het?’ in het spelmenu en volg het advies. Anders ‘Verbinding testen’ in de instellingen, daarna ‘Toepassen’. |
 | **Controller werkt niet in een Steam-game** | Pagina Deze pc, ‘Stappen bekijken’. |
 | **Een nieuwe game verschijnt niet** | Mijn games, ‘Vernieuwen’, klik op de game en wacht 30 seconden. |
 | **Een emulator start de game niet** | Pagina Emulators, ‘Wijzigen’, en controleer daarna de startinstellingen. |
 | **De pc schakelt niet uit vanaf de tv** | Schakel ‘Slaapstand en uitschakelen’ in op de pagina Deze pc. |
+
+Mijn probleem staat er niet bij? Beschrijf het op GitHub, met een gratis account: [Een bug melden](https://github.com/mystery2312/estrade-app/issues/new/choose). Het bericht is openbaar: zet er geen wachtwoorden of persoonlijke gegevens in.

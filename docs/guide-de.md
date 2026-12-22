@@ -60,6 +60,17 @@ Der Fernseher liest die Liste alle 30 Sekunden neu ein, oder wenn du ihn wieder 
 
 Über fünfundzwanzig Emulatoren werden erkannt: Estrade kennt ihre Dateitypen und die Optionen, die ein Spiel im Vollbild starten. Die Liste steht auf der Startseite der Website.
 
+Für die gängigsten Konsolen installiert der Assistent den Emulator und legt den Spieleordner an.
+
+1. Klicke auf der Seite Emulatoren auf „Emulatoren installieren“, hake deine Konsolen an und klicke auf „Installieren“.
+2. Lege deine Spiele in ihren Ordner: Die Schaltfläche „Ordner“ öffnet ihn.
+3. Klicke auf „Öffnen“, um deinen Controller einmal einzurichten und, falls der Emulator danach fragt, das BIOS deiner eigenen Konsole zu wählen.
+4. Füge die Spiele unter Meine Spiele zum Fernseher hinzu.
+
+Liegen deine Spiele schon irgendwo? „Ordner durchsuchen“ erkennt die Konsolen und verknüpft jeden Ordner, ohne deine Dateien zu verschieben.
+
+Für einen Emulator, den du schon hast oder der nicht in der Liste steht:
+
 1. Klicke auf der Seite Emulatoren des Assistenten auf „Emulator hinzufügen“.
 2. Wähle das .exe-Programm des Emulators und dann den Ordner deiner Spiele. Für RetroArch wähle auch einen Core.
 3. Klicke auf „Speichern“ und füge die Spiele dann unter Meine Spiele zum Fernseher hinzu.
@@ -100,6 +111,10 @@ Jeder Controller wird ein Spieler, vier bei den meisten Spielen. „Controller-T
 ## Einstellungen und Netzwerk
 
 Starte in den Einstellungen des Fernsehers „Verbindung testen“ und dann „Übernehmen“: Estrade wählt die Auflösung und Bitrate, die flüssig bleiben.
+
+Während des Spiels zeigt „Ruckelt es?“ im Spielmenü, ob es am Netzwerk, am PC oder an diesem Gerät liegt, und schlägt eine Lösung vor.
+
+Die automatische Bitrate senkt die Bitrate, wenn das Netzwerk viele Bilder verliert: Das Bild setzt kurz aus, während das Spiel weiterläuft. Du kannst sie in den Einstellungen des Fernsehers ausschalten.
 
 Die Einstellungen bieten auch Bilder pro Sekunde, Videoformat, den Vorrang zwischen Reaktion und Flüssigkeit, HDR, Audioausgabe sowie Musik und Klänge des Startbildschirms.
 
@@ -157,8 +172,10 @@ Dieselbe App lässt sich auf einem Android-Handy installieren. Sie bleibt im Que
 | **Der Fernseher findet den PC nicht** | Prüfe auf der Seite Dieser PC, ob Sunshine läuft und ob beide Geräte im selben Netzwerk sind. Sonst füge den PC über seine Adresse hinzu. |
 | **Das Koppeln schlägt fehl** | Seite Mein TV, „Freigeben“, dann ein neuer Code. |
 | **Schwarzes oder verzögertes Bild** | Stelle das Spiel auf „randloses Fenster“ auf dem Hauptbildschirm. Sonst starte das Spiel vom Fernseher aus und dann „Bericht kopieren“ auf der Seite Dieser PC. |
-| **Das Bild ruckelt** | „Verbindung testen“ auf dem Fernseher, dann „Übernehmen“. Senke die Bitrate oder nutze ein Kabel. |
+| **Das Bild ruckelt** | Öffne „Ruckelt es?“ im Spielmenü und folge dem Rat. Sonst „Verbindung testen“ in den Einstellungen, dann „Übernehmen“. |
 | **Controller ohne Wirkung in einem Steam-Spiel** | Seite Dieser PC, „Schritte ansehen“. |
 | **Ein neues Spiel erscheint nicht** | Meine Spiele, „Aktualisieren“, klicke auf das Spiel und warte 30 Sekunden. |
 | **Ein Emulator startet das Spiel nicht** | Seite Emulatoren, „Bearbeiten“, dann die Starteinstellungen prüfen. |
 | **Der PC lässt sich nicht vom Fernseher aus herunterfahren** | Aktiviere „Ruhezustand und Herunterfahren“ auf der Seite Dieser PC. |
+
+Mein Problem steht nicht in der Liste? Beschreibe es auf GitHub, mit einem kostenlosen Konto: [Einen Fehler melden](https://github.com/mystery2312/estrade-app/issues/new/choose). Die Nachricht ist öffentlich: Gib keine Passwörter oder persönlichen Daten an.

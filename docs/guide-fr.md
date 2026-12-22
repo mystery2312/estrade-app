@@ -60,6 +60,17 @@ La télé relit la liste toutes les 30 secondes, ou quand tu la rouvres. Sur la 
 
 Plus de vingt-cinq émulateurs sont reconnus : Estrade connaît leurs types de fichiers et les options qui lancent un jeu en plein écran. Leur liste est sur la page d’accueil du site.
 
+Pour les consoles les plus courantes, l’assistant installe l’émulateur et crée le dossier des jeux.
+
+1. Dans la page Émulateurs, clique sur « Installer des émulateurs », coche tes consoles, puis « Installer ».
+2. Mets tes jeux dans leur dossier : le bouton « Dossier » l’ouvre.
+3. Clique sur « Ouvrir » pour régler ta manette une fois, et choisir le BIOS de ta propre console si l’émulateur en demande un.
+4. Ajoute les jeux à la télé dans Mes jeux.
+
+Tes jeux sont déjà rangés quelque part ? « Chercher dans un dossier » reconnaît les consoles et relie chaque dossier, sans déplacer tes fichiers.
+
+Pour un émulateur que tu as déjà, ou qui n’est pas dans la liste :
+
 1. Dans la page Émulateurs de l’assistant, clique sur « Ajouter un émulateur ».
 2. Choisis le programme .exe de l’émulateur, puis le dossier de tes jeux. Pour RetroArch, choisis aussi un cœur.
 3. Clique sur « Enregistrer », puis ajoute les jeux à la télé dans Mes jeux.
@@ -100,6 +111,10 @@ Chaque manette devient un joueur, quatre pour la plupart des jeux. « Essai des 
 ## Réglages et réseau
 
 Dans les réglages de la télé, lance « Tester la connexion », puis « Appliquer » : Estrade choisit la définition et le débit qui restent fluides.
+
+Pendant une partie, « Ça saccade ? » dans le menu du jeu dit si le problème vient du réseau, du PC ou de cet appareil, et propose un remède.
+
+Le débit automatique baisse le débit si le réseau perd beaucoup d’images : l’image se coupe quelques secondes et le jeu continue. Il se désactive dans les réglages de la télé.
 
 Les réglages proposent aussi le nombre d’images par seconde, le format vidéo, la priorité entre réactivité et fluidité, le HDR, la sortie audio, la musique et les sons de l’accueil.
 
@@ -157,8 +172,10 @@ La même app s’installe sur un téléphone Android. Elle reste en paysage et a
 | **La télé ne trouve pas le PC** | Vérifie que Sunshine tourne, dans la page Ce PC, et que les deux appareils sont sur le même réseau. Sinon, ajoute le PC par son adresse. |
 | **L’association échoue** | Page Ma télé, « Débloquer », puis un nouveau code. |
 | **Image noire ou en retard** | Passe le jeu en « fenêtré sans bordure » sur l’écran principal. Sinon, lance le jeu depuis la télé, puis « Copier le rapport » dans la page Ce PC. |
-| **L’image saccade** | « Tester la connexion » sur la télé, puis « Appliquer ». Baisse le débit ou passe en câble. |
+| **L’image saccade** | Ouvre « Ça saccade ? » dans le menu du jeu et suis son conseil. Sinon, « Tester la connexion » dans les réglages, puis « Appliquer ». |
 | **Manette sans effet dans un jeu Steam** | Page Ce PC, « Voir les étapes ». |
 | **Un nouveau jeu n’apparaît pas** | Mes jeux, « Actualiser », clique sur le jeu, puis attends 30 secondes. |
 | **Un émulateur ne lance pas le jeu** | Page Émulateurs, « Modifier », puis vérifie les réglages de lancement. |
 | **Le PC ne s’éteint pas depuis la télé** | Active « Veille et arrêt » dans la page Ce PC. |
+
+Mon problème n’est pas dans la liste ? Décris-le sur GitHub, avec un compte gratuit : [Signaler un bug](https://github.com/mystery2312/estrade-app/issues/new/choose). Le message est public : n’y mets ni mot de passe ni information personnelle.
