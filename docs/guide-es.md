@@ -54,7 +54,9 @@ Los juegos de Steam, Epic y GOG se encuentran solos: solo tienes que elegir cuá
 2. Haz clic en un juego para añadirlo a la tele o quitarlo. Los juegos que están en la tele aparecen rodeados en amarillo.
 3. Para otro juego, haz clic en «Añadir un .exe» y elige su programa.
 
-La tele vuelve a leer la lista cada 30 segundos, o cuando la vuelves a abrir. En la tele, el botón Opciones de un juego permite fijarlo, ocultarlo o darle su propia imagen.
+La tele vuelve a leer la lista cada 30 segundos, o cuando la vuelves a abrir. El menú de opciones de un juego permite fijarlo, ocultarlo o darle su propia imagen.
+
+¿Muchos juegos? La lupa de la parte superior busca por nombre, y los logos de al lado muestran una sola consola a la vez.
 
 ## Emuladores
 
@@ -98,6 +100,8 @@ En los menús de Estrade, cada mando confirma con su propio botón, y los botone
 | **Confirmar** | A | ✕ | A (B en modo Xbox) | OK |
 | **Atrás** | B | ○ | B (A en modo Xbox) | Atrás |
 | **Opciones del juego** | Y | △ | X | Mantener OK pulsado |
+| **Buscar un juego** | X | □ | Y | Lupa de arriba |
+| **Cambiar de consola** | LB / RB | L1 / R1 | L / R | Logos de arriba |
 | **Menú de Estrade en el juego** | Menú + Vista | Options + Share | + y − | Atrás |
 
 El menú de Estrade en el juego se abre manteniendo pulsados los dos botones. Permite volver al inicio sin cerrar el juego, salir del juego o enviar al PC el botón Xbox, Esc o Alt + Tab.
@@ -118,11 +122,13 @@ La tasa de bits automática la baja si la red pierde muchas imágenes: la imagen
 
 Los ajustes también ofrecen las imágenes por segundo, el formato de vídeo, la prioridad entre respuesta y fluidez, el HDR, la salida de audio, y la música y los sonidos del inicio.
 
+¿El inicio no va fluido en un aparato antiguo? Desactiva «Fondo animado» en los ajustes, categoría Aplicación.
+
 Para una imagen estable: el PC con cable de red, la tele por cable o por wifi de 5 GHz, y sin grandes descargas mientras juegas.
 
 ## Controlar el PC
 
-Desde el menú Mis PC de la tele, puedes encender el PC, suspenderlo o apagarlo.
+El botón de encendido, arriba a la derecha en la tele, enciende el PC, lo suspende o lo apaga.
 
 - Suspensión y apagado: actívalo una vez en la página Este PC del asistente.
 - Encender: el encendido por red (Wake-on-LAN) debe estar activado en el PC.

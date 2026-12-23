@@ -1,5 +1,15 @@
 # Nouveautés
 
+## App 2.0.0 · Assistant 2.10.0 · Batocera 1.1.0
+
+- **Nouvel accueil sur la télé** : jaquettes posées sur un sol qui les reflète, fond animé aux couleurs du jeu, animations dans les menus et logo animé au démarrage.
+- **Un appui lance le jeu.** Triangle (Y sur une manette Xbox) ouvre ses options, à la place des boutons « Reprendre » et « … ».
+- **Recherche** : quelques lettres suffisent. Carré, X ou la loupe en haut de l'écran.
+- **Filtre par console** : L1 et R1 passent d'une console à l'autre.
+- **Logos des consoles** plus petits et plus simples, en bas à droite des jaquettes. Ouvre une fois l'assistant sur le PC pour que la télé les reçoive.
+- **Paramètres rangés par catégorie** : image, connexion, son, manettes, mes PC, application.
+- **Bouton marche/arrêt** à côté de l'heure : allume le PC, le met en veille ou l'éteint.
+
 ## App 1.10.0 · Assistant 2.9.1 · Batocera 1.0.2
 
 - **Assistant Windows** : la liste des émulateurs ne déborde plus du menu de gauche.

@@ -54,7 +54,9 @@ I giochi Steam, Epic e GOG vengono trovati da soli: basta scegliere quali mostra
 2. Fai clic su un gioco per aggiungerlo alla TV o toglierlo. I giochi presenti sulla TV sono contornati di giallo.
 3. Per un altro gioco, fai clic su «Aggiungi un .exe» e scegli il suo programma.
 
-La TV rilegge l’elenco ogni 30 secondi, o quando la riapri. Sulla TV, il pulsante Opzioni di un gioco permette di fissarlo, nasconderlo o dargli un’immagine propria.
+La TV rilegge l’elenco ogni 30 secondi, o quando la riapri. Il menu delle opzioni di un gioco permette di fissarlo, nasconderlo o dargli un’immagine propria.
+
+Tanti giochi? La lente in alto sullo schermo cerca per nome, e i loghi accanto mostrano una console alla volta.
 
 ## Emulatori
 
@@ -98,6 +100,8 @@ Nei menu di Estrade, ogni controller conferma con il proprio pulsante, e i pulsa
 | **Conferma** | A | ✕ | A (B in modalità Xbox) | OK |
 | **Indietro** | B | ○ | B (A in modalità Xbox) | Indietro |
 | **Opzioni del gioco** | Y | △ | X | Pressione lunga su OK |
+| **Cercare un gioco** | X | □ | Y | Lente in alto |
+| **Cambiare console** | LB / RB | L1 / R1 | L / R | Loghi in alto |
 | **Menu Estrade in gioco** | Menu + Visualizza | Options + Share | + e − | Indietro |
 
 Il menu Estrade in gioco si apre tenendo premuti i due pulsanti. Permette di tornare alla schermata principale senza chiudere il gioco, di uscire dal gioco o di inviare al PC il pulsante Xbox, Esc o Alt + Tab.
@@ -118,11 +122,13 @@ Il bitrate automatico si abbassa se la rete perde molte immagini: l’immagine s
 
 Le impostazioni offrono anche i fotogrammi al secondo, il formato video, la priorità tra reattività e fluidità, l’HDR, l’uscita audio, e la musica e i suoni della schermata principale.
 
+La schermata iniziale non è fluida su un vecchio dispositivo? Disattiva «Sfondo animato» nelle impostazioni, categoria App.
+
 Per un’immagine stabile: il PC con cavo di rete, la TV via cavo o in Wi-Fi a 5 GHz, e nessun grosso download durante la partita.
 
 ## Controllare il PC
 
-Dal menu I miei PC della TV puoi accendere il PC, sospenderlo o spegnerlo.
+Il pulsante di accensione, in alto a destra sulla TV, accende il PC, lo sospende o lo spegne.
 
 - Sospensione e spegnimento: da attivare una volta nella pagina Questo PC dell’assistente.
 - Accensione: il risveglio tramite rete (Wake-on-LAN) deve essere attivo sul PC.

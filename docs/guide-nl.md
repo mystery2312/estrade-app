@@ -54,7 +54,9 @@ Steam-, Epic- en GOG-games worden vanzelf gevonden: kies gewoon welke je op de t
 2. Klik op een game om hem aan de tv toe te voegen of te verwijderen. Games op de tv hebben een gele rand.
 3. Voor een andere game klik je op ‘.exe toevoegen’ en kies je het programma.
 
-De tv leest de lijst elke 30 seconden opnieuw, of wanneer je hem opnieuw opent. Op de tv kun je een game via de knop Opties vastzetten, verbergen of eigen beeldinstellingen geven.
+De tv leest de lijst elke 30 seconden opnieuw, of wanneer je hem opnieuw opent. In het optiemenu van een game kun je die vastzetten, verbergen of eigen beeldinstellingen geven.
+
+Veel games? Het vergrootglas bovenaan het scherm zoekt op naam, en de logo’s ernaast tonen één console tegelijk.
 
 ## Emulators
 
@@ -98,6 +100,8 @@ In de menu’s van Estrade bevestigt elke controller met zijn eigen knop, en de 
 | **Bevestigen** | A | ✕ | A (B in Xbox-modus) | OK |
 | **Terug** | B | ○ | B (A in Xbox-modus) | Terug |
 | **Game-opties** | Y | △ | X | Lang op OK drukken |
+| **Een game zoeken** | X | □ | Y | Vergrootglas bovenaan |
+| **Van console wisselen** | LB / RB | L1 / R1 | L / R | Logo’s bovenaan |
 | **Estrade-menu tijdens het spel** | Menu + Weergave | Options + Share | + en − | Terug |
 
 Het Estrade-menu tijdens het spel open je door beide knoppen ingedrukt te houden. Je kunt er terug naar het startscherm zonder de game te sluiten, de game afsluiten, of de Xbox-knop, Esc of Alt + Tab naar de pc sturen.
@@ -118,11 +122,13 @@ Automatische bitsnelheid verlaagt de bitsnelheid als het netwerk veel beelden ve
 
 De instellingen bieden ook beelden per seconde, videoformaat, de voorrang tussen reactiesnelheid en vloeiendheid, HDR, audio-uitvoer, en de muziek en geluiden van het startscherm.
 
+Hapert het startscherm op een oud apparaat? Zet ‘Bewegende achtergrond’ uit in de instellingen, categorie App.
+
 Voor een stabiel beeld: de pc met een netwerkkabel, de tv bekabeld of op 5 GHz-wifi, en geen grote downloads tijdens het spelen.
 
 ## De pc bedienen
 
-Via het menu Mijn pc’s op de tv kun je de pc aanzetten, in slaapstand zetten of uitschakelen.
+De aan-uitknop rechtsboven op de tv zet de pc aan, in slaapstand of uit.
 
 - Slaapstand en uitschakelen: één keer inschakelen op de pagina Deze pc van de assistent.
 - Aanzetten: wekken via het netwerk (Wake-on-LAN) moet op de pc ingeschakeld zijn.

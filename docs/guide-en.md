@@ -54,7 +54,9 @@ Steam, Epic and GOG games are found automatically: just choose which ones to sho
 2. Click a game to add it to the TV or remove it. Games on the TV are outlined in yellow.
 3. For any other game, click “Add an .exe” and choose its program.
 
-The TV reloads the list every 30 seconds, or when you reopen it. On the TV, a game’s Options button lets you pin it, hide it or give it its own picture settings.
+The TV reloads the list every 30 seconds, or when you reopen it. A game’s options menu lets you pin it, hide it or give it its own picture settings.
+
+Lots of games? The magnifying glass at the top of the screen searches by name, and the logos next to it show one console at a time.
 
 ## Emulators
 
@@ -98,6 +100,8 @@ In Estrade’s menus, each controller confirms with its own button, and the butt
 | **Confirm** | A | ✕ | A (B in Xbox mode) | OK |
 | **Back** | B | ○ | B (A in Xbox mode) | Back |
 | **Game options** | Y | △ | X | Long press on OK |
+| **Search for a game** | X | □ | Y | Magnifying glass at the top |
+| **Change console** | LB / RB | L1 / R1 | L / R | Logos at the top |
 | **Estrade in-game menu** | Menu + View | Options + Share | + and − | Back |
 
 The Estrade in-game menu opens by holding both buttons. It lets you go back to the home screen without closing the game, quit the game, or send the Xbox button, Esc or Alt + Tab to the PC.
@@ -118,11 +122,13 @@ Automatic bitrate lowers the bitrate if the network drops many frames: the pictu
 
 The settings also offer frames per second, video format, the balance between responsiveness and smoothness, HDR, audio output, and the home screen’s music and sounds.
 
+Is the home screen not smooth on an old device? Turn off “Animated background” in the settings, App category.
+
 For a steady picture: the PC on a network cable, the TV wired or on 5 GHz Wi-Fi, and no big downloads while playing.
 
 ## Control the PC
 
-From the TV’s My PCs menu, you can turn the PC on, put it to sleep or shut it down.
+The power button, at the top right of the TV screen, turns the PC on, puts it to sleep or shuts it down.
 
 - Sleep and shutdown: turn on once in the assistant’s This PC page.
 - Turning on: wake over the network (Wake-on-LAN) must be enabled on the PC.

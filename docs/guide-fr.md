@@ -54,7 +54,9 @@ Les jeux Steam, Epic et GOG sont trouvés tout seuls : il suffit de choisir ceux
 2. Clique sur un jeu pour l’ajouter à la télé ou l’en retirer. Les jeux présents sur la télé sont entourés en jaune.
 3. Pour un autre jeu, clique sur « Ajouter un .exe » et choisis son programme.
 
-La télé relit la liste toutes les 30 secondes, ou quand tu la rouvres. Sur la télé, le bouton Options d’un jeu permet de l’épingler, de le masquer ou de lui donner sa propre image.
+La télé relit la liste toutes les 30 secondes, ou quand tu la rouvres. Le menu d’options d’un jeu permet de l’épingler, de le masquer ou de lui donner sa propre image.
+
+Beaucoup de jeux ? La loupe en haut de l’écran cherche par nom, et les logos à côté n’affichent qu’une console à la fois.
 
 ## Émulateurs
 
@@ -98,6 +100,8 @@ Dans les menus d’Estrade, chaque manette valide avec son propre bouton, et les
 | **Valider** | A | ✕ | A (B en mode Xbox) | OK |
 | **Retour** | B | ○ | B (A en mode Xbox) | Retour |
 | **Options du jeu** | Y | △ | X | Appui long sur OK |
+| **Rechercher un jeu** | X | □ | Y | Loupe en haut |
+| **Changer de console** | LB / RB | L1 / R1 | L / R | Logos en haut |
 | **Menu Estrade en jeu** | Menu + Affichage | Options + Share | + et − | Retour |
 
 Le menu Estrade en jeu s’ouvre en maintenant les deux boutons. Il permet de revenir à l’accueil sans fermer le jeu, de quitter le jeu, ou d’envoyer le bouton Xbox, Échap ou Alt + Tab au PC.
@@ -118,11 +122,13 @@ Le débit automatique baisse le débit si le réseau perd beaucoup d’images : 
 
 Les réglages proposent aussi le nombre d’images par seconde, le format vidéo, la priorité entre réactivité et fluidité, le HDR, la sortie audio, la musique et les sons de l’accueil.
 
+L’accueil manque de fluidité sur un vieil appareil ? Coupe « Fond animé » dans les paramètres, catégorie Application.
+
 Pour une image stable : le PC en câble réseau, la télé en câble ou en Wi-Fi 5 GHz, et pas de gros téléchargement pendant la partie.
 
 ## Piloter le PC
 
-Depuis le menu Mes PC de la télé, tu peux allumer le PC, le mettre en veille ou l’éteindre.
+Le bouton marche/arrêt, en haut à droite de la télé, allume le PC, le met en veille ou l’éteint.
 
 - Veille et arrêt : à activer une fois dans la page Ce PC de l’assistant.
 - Allumer : le réveil par le réseau (Wake-on-LAN) doit être activé sur le PC.

@@ -54,7 +54,9 @@ Spiele von Steam, Epic und GOG werden automatisch gefunden: Wähle einfach aus, 
 2. Klicke auf ein Spiel, um es zum Fernseher hinzuzufügen oder zu entfernen. Spiele auf dem Fernseher sind gelb umrandet.
 3. Für ein anderes Spiel klicke auf „.exe hinzufügen“ und wähle sein Programm.
 
-Der Fernseher liest die Liste alle 30 Sekunden neu ein, oder wenn du ihn wieder öffnest. Über die Taste Optionen eines Spiels kannst du es anheften, ausblenden oder ihm eigene Bildeinstellungen geben.
+Der Fernseher liest die Liste alle 30 Sekunden neu ein, oder wenn du ihn wieder öffnest. Im Optionsmenü eines Spiels kannst du es anheften, ausblenden oder ihm eigene Bildeinstellungen geben.
+
+Viele Spiele? Die Lupe oben auf dem Bildschirm sucht nach Namen, und die Logos daneben zeigen jeweils nur eine Konsole.
 
 ## Emulatoren
 
@@ -98,6 +100,8 @@ In den Menüs von Estrade bestätigt jeder Controller mit seiner eigenen Taste, 
 | **Bestätigen** | A | ✕ | A (B im Xbox-Modus) | OK |
 | **Zurück** | B | ○ | B (A im Xbox-Modus) | Zurück |
 | **Spieloptionen** | Y | △ | X | OK lange drücken |
+| **Spiel suchen** | X | □ | Y | Lupe oben |
+| **Konsole wechseln** | LB / RB | L1 / R1 | L / R | Logos oben |
 | **Estrade-Menü im Spiel** | Menü + Ansicht | Options + Share | + und − | Zurück |
 
 Das Estrade-Menü im Spiel öffnet sich, wenn du beide Tasten gedrückt hältst. Damit kehrst du zum Startbildschirm zurück, ohne das Spiel zu schließen, beendest das Spiel oder schickst die Xbox-Taste, Esc oder Alt + Tab an den PC.
@@ -118,11 +122,13 @@ Die automatische Bitrate senkt die Bitrate, wenn das Netzwerk viele Bilder verli
 
 Die Einstellungen bieten auch Bilder pro Sekunde, Videoformat, den Vorrang zwischen Reaktion und Flüssigkeit, HDR, Audioausgabe sowie Musik und Klänge des Startbildschirms.
 
+Ruckelt die Startseite auf einem alten Gerät? Schalte „Animierter Hintergrund“ in den Einstellungen unter App aus.
+
 Für ein stabiles Bild: der PC per Netzwerkkabel, der Fernseher per Kabel oder über 5-GHz-WLAN, und keine großen Downloads während des Spielens.
 
 ## Den PC steuern
 
-Über das Menü Meine PCs auf dem Fernseher kannst du den PC einschalten, in den Ruhezustand versetzen oder herunterfahren.
+Die Ein/Aus-Schaltfläche oben rechts auf dem Fernseher schaltet den PC ein, versetzt ihn in den Ruhezustand oder fährt ihn herunter.
 
 - Ruhezustand und Herunterfahren: einmal auf der Seite Dieser PC des Assistenten aktivieren.
 - Einschalten: Das Aufwecken über das Netzwerk (Wake-on-LAN) muss auf dem PC aktiviert sein.
