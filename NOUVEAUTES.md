@@ -1,5 +1,9 @@
 # Nouveautés
 
+## App 2.1.1 · Assistant 2.12.0 · Batocera 1.1.1 · Steam Deck 1.0.0 · Switch 1.0.0
+
+- **Jouer hors de la maison** : en bas de la page Ma télé de l'assistant Windows, « Installer » télécharge Tailscale sur son site officiel, vérifie sa signature et t'aide à te connecter. L'assistant affiche ensuite l'adresse à taper dans l'app. Installe aussi Tailscale sur ton téléphone ou ta télé, avec le même compte. Tout nouveau : signale ce qui ne va pas.
+
 ## App 2.1.1 · Assistant 2.11.0 · Batocera 1.1.1 · Steam Deck 1.0.0 · Switch 1.0.0
 
 - **Températures et performances** : dans la page Ce PC de l'assistant Windows, une fenêtre montre la température, la charge et la mémoire du processeur et de la carte graphique. Avec deux écrans, elle s'ouvre sur le deuxième et reste visible pendant que tu joues. Avec un seul, elle s'ouvre quand aucun jeu n'est lancé. La température du processeur demande que MSI Afterburner soit ouvert. Tout nouveau : signale ce qui ne va pas.

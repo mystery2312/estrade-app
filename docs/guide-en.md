@@ -124,6 +124,8 @@ The settings also offer frames per second, video format, the balance between res
 
 Is the home screen not smooth on an old device? Turn off “Animated background” in the settings, App category.
 
+To play away from home: at the bottom of the My TV page, the assistant installs Tailscale from its official website and shows the address to type in the app. Install Tailscale on your phone or TV too, with the same account. There is no port to open on your router, but the PC must stay on.
+
 For a steady picture: the PC on a network cable, the TV wired or on 5 GHz Wi-Fi, and no big downloads while playing.
 
 ## Control the PC

@@ -124,6 +124,8 @@ Die Einstellungen bieten auch Bilder pro Sekunde, Videoformat, den Vorrang zwisc
 
 Ruckelt die Startseite auf einem alten Gerät? Schalte „Animierter Hintergrund“ in den Einstellungen unter App aus.
 
+Unterwegs spielen: Unten auf der Seite Mein TV installiert der Assistent Tailscale von der offiziellen Website und zeigt die Adresse für die App an. Installiere Tailscale auch auf deinem Handy oder Fernseher, mit demselben Konto. Du musst keinen Port im Router öffnen, aber der PC muss eingeschaltet bleiben.
+
 Für ein stabiles Bild: der PC per Netzwerkkabel, der Fernseher per Kabel oder über 5-GHz-WLAN, und keine großen Downloads während des Spielens.
 
 ## Den PC steuern

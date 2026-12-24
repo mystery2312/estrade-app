@@ -124,6 +124,8 @@ De instellingen bieden ook beelden per seconde, videoformaat, de voorrang tussen
 
 Hapert het startscherm op een oud apparaat? Zet ‘Bewegende achtergrond’ uit in de instellingen, categorie App.
 
+Buitenshuis spelen: onderaan de pagina Mijn tv installeert de assistent Tailscale vanaf de officiële site en toont het adres dat je in de app typt. Installeer Tailscale ook op je telefoon of tv, met hetzelfde account. Je hoeft geen poort te openen op je router, maar de pc moet aan blijven.
+
 Voor een stabiel beeld: de pc met een netwerkkabel, de tv bekabeld of op 5 GHz-wifi, en geen grote downloads tijdens het spelen.
 
 ## De pc bedienen

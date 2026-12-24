@@ -124,6 +124,8 @@ Le impostazioni offrono anche i fotogrammi al secondo, il formato video, la prio
 
 La schermata iniziale non è fluida su un vecchio dispositivo? Disattiva «Sfondo animato» nelle impostazioni, categoria App.
 
+Per giocare fuori casa: in fondo alla pagina La mia TV, l’assistente installa Tailscale dal sito ufficiale e mostra l’indirizzo da inserire nell’app. Installa Tailscale anche sul telefono o sulla TV, con lo stesso account. Non serve aprire porte sul router, ma il PC deve restare acceso.
+
 Per un’immagine stabile: il PC con cavo di rete, la TV via cavo o in Wi-Fi a 5 GHz, e nessun grosso download durante la partita.
 
 ## Controllare il PC

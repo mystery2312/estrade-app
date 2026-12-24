@@ -124,6 +124,8 @@ Los ajustes también ofrecen las imágenes por segundo, el formato de vídeo, la
 
 ¿El inicio no va fluido en un aparato antiguo? Desactiva «Fondo animado» en los ajustes, categoría Aplicación.
 
+Para jugar fuera de casa: al final de la página Mi TV, el asistente instala Tailscale desde su sitio oficial y muestra la dirección que debes escribir en la app. Instala también Tailscale en tu móvil o tele, con la misma cuenta. No hay que abrir ningún puerto en el router, pero el PC debe seguir encendido.
+
 Para una imagen estable: el PC con cable de red, la tele por cable o por wifi de 5 GHz, y sin grandes descargas mientras juegas.
 
 ## Controlar el PC

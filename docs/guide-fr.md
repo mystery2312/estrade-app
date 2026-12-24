@@ -124,6 +124,8 @@ Les réglages proposent aussi le nombre d’images par seconde, le format vidéo
 
 L’accueil manque de fluidité sur un vieil appareil ? Coupe « Fond animé » dans les paramètres, catégorie Application.
 
+Pour jouer hors de la maison : en bas de la page Ma télé, l’assistant installe Tailscale depuis son site officiel et affiche l’adresse à taper dans l’app. Installe aussi Tailscale sur ton téléphone ou ta télé, avec le même compte. Aucun port n’est à ouvrir dans ta box, mais le PC doit rester allumé.
+
 Pour une image stable : le PC en câble réseau, la télé en câble ou en Wi-Fi 5 GHz, et pas de gros téléchargement pendant la partie.
 
 ## Piloter le PC
