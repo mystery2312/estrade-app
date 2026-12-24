@@ -1,5 +1,10 @@
 # Nouveautés
 
+## App 2.1.1 · Assistant 2.10.0 · Batocera 1.1.0 · Steam Deck 1.0.0 · Switch 1.0.0
+
+- **Boutons réattribués** : ils ne sont plus annulés en jeu quand « Inverser A/B et X/Y » est activé.
+- **Essai des manettes** : les boutons portent les lettres de ta manette, Nintendo ou PlayStation, quand le mode Xbox est désactivé. L'écran indique aussi la marque reconnue.
+
 ## App 2.1.0 · Assistant 2.10.0 · Batocera 1.1.0 · Steam Deck 1.0.0 · Switch 1.0.0
 
 - **Lancement d'un jeu** : la jaquette avance vers toi jusqu'à un nouvel écran de chargement, dans le même décor que l'accueil, avec un nouveau son.
