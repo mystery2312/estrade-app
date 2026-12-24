@@ -164,6 +164,27 @@ Laat een scherm aangesloten op de Batocera-pc: dat beeld gaat naar de tv. Koppel
 
 Om alles te verwijderen typ je dezelfde regel met `-s enlever` aan het einde. Je games blijven staan.
 
+## Steam Deck
+
+Estrade kan op een Steam Deck of een 64-bits Linux-pc worden geïnstalleerd, om daar de games van je pc te tonen. Deze versie is nieuw en nog experimenteel.
+
+1. Ga naar de bureaubladmodus, open Konsole en plak deze regel: `curl -fsSL https://estrade-gaming.duckdns.org/deck.sh | bash`
+2. Wacht tot het klaar is: de regel installeert ook Moonlight, dat het beeld van de games toont, en voegt Estrade toe aan Steam.
+3. Ga terug naar de gamemodus: Estrade staat in je bibliotheek, bij Niet-Steam.
+4. Kies je pc en typ de 4 cijfers over op de pagina Mijn tv van de assistent.
+
+Druk tijdens het spelen op L1 + R1 + Start + Select tegelijk om terug te gaan naar Estrade.
+
+## Nintendo Switch
+
+Je hebt een Switch van de eerste generatie nodig die hbmenu al opent. Deze versie is nieuw en nog experimenteel.
+
+1. Download [Estrade.nro](https://estrade-gaming.duckdns.org/Estrade.nro) en kopieer het naar de map switch op de SD-kaart.
+2. Open hbmenu door R ingedrukt te houden terwijl een game van de console start, en start dan Estrade. Vanuit het Album is er niet genoeg geheugen.
+3. Kies je pc en typ de 4 cijfers over op de pagina Mijn tv van de assistent.
+
+Tijdens het spelen openen + en − samen het menu: stoppen, toetsenbord, volume.
+
 ## Spelen op een telefoon
 
 Dezelfde app werkt op een Android-telefoon. Ze blijft liggend en toont tijdens het spel een aanraakcontroller.

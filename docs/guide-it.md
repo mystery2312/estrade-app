@@ -164,6 +164,27 @@ Lascia uno schermo collegato al PC Batocera: è la sua immagine che va alla TV. 
 
 Per rimuovere tutto, digita la stessa riga aggiungendo `-s enlever` alla fine. I tuoi giochi non vengono toccati.
 
+## Steam Deck
+
+Estrade si installa su uno Steam Deck o su un PC Linux a 64 bit, per mostrarvi i giochi del tuo PC. Questa versione è nuova e ancora sperimentale.
+
+1. Passa alla modalità Desktop, apri Konsole e incolla questa riga: `curl -fsSL https://estrade-gaming.duckdns.org/deck.sh | bash`
+2. Attendi la fine: la riga installa anche Moonlight, che mostra l’immagine dei giochi, e aggiunge Estrade a Steam.
+3. Torna alla modalità Gioco: Estrade è nella libreria, tra i giochi non di Steam.
+4. Scegli il PC e ricopia le 4 cifre nella pagina La mia TV dell’assistente.
+
+Per tornare a Estrade durante una partita, premi L1 + R1 + Start + Select tutti insieme.
+
+## Nintendo Switch
+
+Serve una Switch di prima generazione che apra già hbmenu. Questa versione è nuova e ancora sperimentale.
+
+1. Scarica [Estrade.nro](https://estrade-gaming.duckdns.org/Estrade.nro) e copialo nella cartella switch della scheda SD.
+2. Apri hbmenu tenendo premuto R mentre si avvia un gioco della console, poi avvia Estrade. Dall’Album la memoria non basta.
+3. Scegli il PC e ricopia le 4 cifre nella pagina La mia TV dell’assistente.
+
+Durante una partita, + e − insieme aprono il menu: uscita, tastiera, volume.
+
 ## Giocare su un telefono
 
 La stessa app si installa su un telefono Android. Resta in orizzontale e mostra un controller touch durante il gioco.

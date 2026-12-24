@@ -14,6 +14,8 @@ Estrade réunit tes jeux Steam, Epic, GOG et tes émulateurs sur une télé Andr
 | Android TV, Google TV, Fire TV, téléphone Android | [estrade.apk](https://github.com/mystery2312/estrade-app/releases/latest/download/estrade.apk) |
 | PC Windows 10 ou 11 | [Estrade-PC.exe](https://github.com/mystery2312/estrade-app/releases/latest/download/Estrade-PC.exe) |
 | PC Batocera | `curl -sL https://estrade-gaming.duckdns.org/batocera.sh \| bash` |
+| Steam Deck, PC Linux 64 bits (expérimental) | `curl -fsSL https://estrade-gaming.duckdns.org/deck.sh \| bash` |
+| Nintendo Switch avec hbmenu (expérimental) | [Estrade.nro](https://github.com/mystery2312/estrade-app/releases/latest/download/Estrade.nro) |
 
 Sur la télé, le plus simple est l'app **Downloader** avec le code **8406945**.
 
@@ -35,8 +37,8 @@ Guide complet : [Français](docs/guide-fr.md) · [English](docs/guide-en.md) · 
 
 ## Licence
 
-Estrade est un logiciel libre, sous licence [GNU GPL version 3](LICENSE), sans garantie. L'app est fondée sur [Moonlight pour Android](https://github.com/moonlight-stream/moonlight-android) et utilise [Sunshine](https://github.com/SunshineStream/Sunshine) sur le PC.
+Estrade est un logiciel libre, sous licence [GNU GPL version 3](LICENSE), sans garantie. L'app est fondée sur [Moonlight pour Android](https://github.com/moonlight-stream/moonlight-android) et utilise [Sunshine](https://github.com/SunshineStream/Sunshine) sur le PC. La version Switch est fondée sur [Moonlight-Switch](https://github.com/XITRIX/Moonlight-Switch).
 
-Ce dépôt ne contient que les versions et la documentation. [Le code source se télécharge sur le site](https://estrade-gaming.duckdns.org/estrade-source.tar.gz).
+Ce dépôt ne contient que les versions et la documentation. [Le code source se télécharge sur le site](https://estrade-gaming.duckdns.org/estrade-source.tar.gz), et [celui de la version Switch aussi](https://estrade-gaming.duckdns.org/estrade-switch-source.tar.xz).
 
 Aucun jeu, BIOS ni clé n'est fourni. Les noms et logos des consoles appartiennent à leurs propriétaires.

@@ -14,6 +14,8 @@ Estrade brings your Steam, Epic and GOG games and your emulators together on an 
 | Android TV, Google TV, Fire TV, Android phone | [estrade.apk](https://github.com/mystery2312/estrade-app/releases/latest/download/estrade.apk) |
 | Windows 10 or 11 PC | [Estrade-PC.exe](https://github.com/mystery2312/estrade-app/releases/latest/download/Estrade-PC.exe) |
 | Batocera PC | `curl -sL https://estrade-gaming.duckdns.org/batocera.sh \| bash` |
+| Steam Deck, 64-bit Linux PC (experimental) | `curl -fsSL https://estrade-gaming.duckdns.org/deck.sh \| bash` |
+| Nintendo Switch with hbmenu (experimental) | [Estrade.nro](https://github.com/mystery2312/estrade-app/releases/latest/download/Estrade.nro) |
 
 On the TV, the easiest way is the **Downloader** app with code **8406945**.
 
@@ -35,8 +37,8 @@ Full guide: [English](docs/guide-en.md) · [Français](docs/guide-fr.md) · [Ned
 
 ## Licence
 
-Estrade is free software under the [GNU GPL version 3](LICENSE), with no warranty. The app is based on [Moonlight for Android](https://github.com/moonlight-stream/moonlight-android) and uses [Sunshine](https://github.com/SunshineStream/Sunshine) on the PC.
+Estrade is free software under the [GNU GPL version 3](LICENSE), with no warranty. The app is based on [Moonlight for Android](https://github.com/moonlight-stream/moonlight-android) and uses [Sunshine](https://github.com/SunshineStream/Sunshine) on the PC. The Switch version is based on [Moonlight-Switch](https://github.com/XITRIX/Moonlight-Switch).
 
-This repository only holds releases and documentation. [The source code can be downloaded from the website](https://estrade-gaming.duckdns.org/estrade-source.tar.gz).
+This repository only holds releases and documentation. [The source code can be downloaded from the website](https://estrade-gaming.duckdns.org/estrade-source.tar.gz), and so can [the source of the Switch version](https://estrade-gaming.duckdns.org/estrade-switch-source.tar.xz).
 
 No games, BIOS or keys are provided. Console names and logos belong to their owners.

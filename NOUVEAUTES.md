@@ -1,5 +1,12 @@
 # Nouveautés
 
+## App 2.1.0 · Assistant 2.10.0 · Batocera 1.1.0 · Steam Deck 1.0.0 · Switch 1.0.0
+
+- **Lancement d'un jeu** : la jaquette avance vers toi jusqu'à un nouvel écran de chargement, dans le même décor que l'accueil, avec un nouveau son.
+- **Son** à chaque changement de jaquette.
+- **Estrade sur Steam Deck**, et sur PC Linux 64 bits : le même accueil que sur la télé, à la manette, dans le mode Jeu. Tout nouveau, encore expérimental.
+- **Estrade sur Nintendo Switch** (première génération, avec hbmenu) : le même accueil, sur l'écran de la console ou sur la télé. Tout nouveau, encore expérimental.
+
 ## App 2.0.0 · Assistant 2.10.0 · Batocera 1.1.0
 
 - **Nouvel accueil sur la télé** : jaquettes posées sur un sol qui les reflète, fond animé aux couleurs du jeu, animations dans les menus et logo animé au démarrage.
