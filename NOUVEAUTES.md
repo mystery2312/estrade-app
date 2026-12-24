@@ -1,5 +1,10 @@
 # Nouveautés
 
+## App 2.1.1 · Assistant 2.11.0 · Batocera 1.1.1 · Steam Deck 1.0.0 · Switch 1.0.0
+
+- **Températures et performances** : dans la page Ce PC de l'assistant Windows, une fenêtre montre la température, la charge et la mémoire du processeur et de la carte graphique. Avec deux écrans, elle s'ouvre sur le deuxième et reste visible pendant que tu joues. Avec un seul, elle s'ouvre quand aucun jeu n'est lancé. La température du processeur demande que MSI Afterburner soit ouvert. Tout nouveau : signale ce qui ne va pas.
+- **Batocera** : « Carte graphique » est traduit dans les six langues.
+
 ## App 2.1.1 · Assistant 2.10.0 · Batocera 1.1.0 · Steam Deck 1.0.0 · Switch 1.0.0
 
 - **Boutons réattribués** : ils ne sont plus annulés en jeu quand « Inverser A/B et X/Y » est activé.

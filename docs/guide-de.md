@@ -134,6 +134,7 @@ Die Ein/Aus-Schaltfläche oben rechts auf dem Fernseher schaltet den PC ein, ver
 - Einschalten: Das Aufwecken über das Netzwerk (Wake-on-LAN) muss auf dem PC aktiviert sein.
 - PC-Modus: dieselbe Bibliothek im Vollbild auf dem PC, um dort mit dem Controller zu spielen.
 - Das Symbol neben der Windows-Uhr öffnet den PC-Modus, beendet das Streaming oder startet den Assistenten mit Windows.
+- Temperaturen und Leistung, auf der Seite Dieser PC: Ein Fenster zeigt Temperatur und Auslastung von Prozessor und Grafikkarte. Mit zwei Bildschirmen öffnet es sich auf dem zweiten, auch während eines Spiels; mit nur einem, wenn kein Spiel läuft. Für die Prozessortemperatur muss MSI Afterburner geöffnet sein.
 
 Während eines vom Fernseher gestarteten Spiels verdeckt ein Vorhang den Windows-Desktop. Öffnet sich ein Spiel langsam, etwa auf einer alten Festplatte, warte: Es kommt nach vorn, sobald sein Fenster aufgeht.
 
