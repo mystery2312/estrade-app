@@ -136,7 +136,7 @@ Il pulsante di accensione, in alto a destra sulla TV, accende il PC, lo sospende
 - Accensione: il risveglio tramite rete (Wake-on-LAN) deve essere attivo sul PC.
 - Modalità PC: la stessa libreria a schermo intero sul PC, per giocarci con il controller.
 - L’icona vicino all’orologio di Windows apre la modalità PC, interrompe lo streaming o avvia l’assistente con Windows.
-- Temperature e prestazioni, nella pagina Questo PC: una finestra mostra la temperatura e il carico del processore e della scheda grafica. Con due schermi si apre sul secondo, anche durante una partita; con uno solo, quando nessun gioco è avviato. Per la temperatura del processore, MSI Afterburner deve essere aperto.
+- Temperature e prestazioni, nella pagina Questo PC: una finestra mostra la temperatura e il carico del processore e della scheda grafica. Con due schermi si apre sul secondo, anche durante una partita; con uno solo, quando nessun gioco è avviato. Per la temperatura del processore, MSI Afterburner deve essere aperto. Un pulsante lo installa e lo apre.
 
 Durante una partita avviata dalla TV, un sipario nasconde il desktop di Windows. Se un gioco tarda ad aprirsi, per esempio su un vecchio disco rigido, aspetta: passa davanti appena si apre la sua finestra.
 

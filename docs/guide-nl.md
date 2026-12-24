@@ -136,7 +136,7 @@ De aan-uitknop rechtsboven op de tv zet de pc aan, in slaapstand of uit.
 - Aanzetten: wekken via het netwerk (Wake-on-LAN) moet op de pc ingeschakeld zijn.
 - Pc-modus: dezelfde bibliotheek op volledig scherm op de pc, om daar met een controller te spelen.
 - Het pictogram bij de klok van Windows opent de pc-modus, stopt het streamen of start de assistent met Windows.
-- Temperaturen en prestaties, op de pagina Deze pc: een venster toont de temperatuur en belasting van de processor en de grafische kaart. Met twee schermen opent het op het tweede, ook tijdens een game; met één scherm als er geen game draait. Voor de temperatuur van de processor moet MSI Afterburner open zijn.
+- Temperaturen en prestaties, op de pagina Deze pc: een venster toont de temperatuur en belasting van de processor en de grafische kaart. Met twee schermen opent het op het tweede, ook tijdens een game; met één scherm als er geen game draait. Voor de temperatuur van de processor moet MSI Afterburner open zijn. Een knop installeert en opent het.
 
 Tijdens een game die vanaf de tv is gestart, verbergt een gordijn het Windows-bureaublad. Opent een game traag, bijvoorbeeld op een oude harde schijf, wacht dan: hij komt naar voren zodra zijn venster opent.
 

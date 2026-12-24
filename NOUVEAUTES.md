@@ -1,5 +1,10 @@
 # Nouveautés
 
+## App 2.1.1 · Assistant 2.12.1 · Batocera 1.1.1 · Steam Deck 1.0.0 · Switch 1.0.0
+
+- **Température de la carte graphique** : elle ne reste plus à 0° sur certaines cartes NVIDIA anciennes, comme la GTX 760.
+- **Température du processeur** : dans la fenêtre Températures et performances, un bouton installe MSI Afterburner, qui sait la lire, puis l'ouvre. Le fichier est vérifié avant l'installation.
+
 ## App 2.1.1 · Assistant 2.12.0 · Batocera 1.1.1 · Steam Deck 1.0.0 · Switch 1.0.0
 
 - **Jouer hors de la maison** : en bas de la page Ma télé de l'assistant Windows, « Installer » télécharge Tailscale sur son site officiel, vérifie sa signature et t'aide à te connecter. L'assistant affiche ensuite l'adresse à taper dans l'app. Installe aussi Tailscale sur ton téléphone ou ta télé, avec le même compte. Tout nouveau : signale ce qui ne va pas.

@@ -136,7 +136,7 @@ El botón de encendido, arriba a la derecha en la tele, enciende el PC, lo suspe
 - Encender: el encendido por red (Wake-on-LAN) debe estar activado en el PC.
 - Modo PC: la misma biblioteca a pantalla completa en el PC, para jugar allí con el mando.
 - El icono junto al reloj de Windows abre el modo PC, corta el streaming o inicia el asistente con Windows.
-- Temperaturas y rendimiento, en la página Este PC: una ventana muestra la temperatura y la carga del procesador y de la tarjeta gráfica. Con dos pantallas, se abre en la segunda, incluso durante una partida; con una sola, cuando no hay ningún juego abierto. Para la temperatura del procesador, MSI Afterburner debe estar abierto.
+- Temperaturas y rendimiento, en la página Este PC: una ventana muestra la temperatura y la carga del procesador y de la tarjeta gráfica. Con dos pantallas, se abre en la segunda, incluso durante una partida; con una sola, cuando no hay ningún juego abierto. Para la temperatura del procesador, MSI Afterburner debe estar abierto. Un botón lo instala y lo abre.
 
 Durante una partida iniciada desde la tele, una cortina oculta el escritorio de Windows. Si un juego tarda en abrirse, por ejemplo en un disco duro antiguo, espera: pasa delante en cuanto se abre su ventana.
 

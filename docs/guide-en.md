@@ -136,7 +136,7 @@ The power button, at the top right of the TV screen, turns the PC on, puts it to
 - Turning on: wake over the network (Wake-on-LAN) must be enabled on the PC.
 - PC mode: the same library in full screen on the PC, to play there with a controller.
 - The icon next to the Windows clock opens PC mode, stops streaming or starts the assistant with Windows.
-- Temperatures and performance, on the This PC page: a window shows the temperature and load of the processor and graphics card. With two screens, it opens on the second one, even during a game; with only one, when no game is running. The processor temperature needs MSI Afterburner to be open.
+- Temperatures and performance, on the This PC page: a window shows the temperature and load of the processor and graphics card. With two screens, it opens on the second one, even during a game; with only one, when no game is running. The processor temperature needs MSI Afterburner to be open. A button installs and opens it.
 
 During a game started from the TV, a curtain hides the Windows desktop. If a game is slow to open, for example on an old hard drive, wait: it comes to the front as soon as its window opens.
 

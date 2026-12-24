@@ -136,7 +136,7 @@ Le bouton marche/arrêt, en haut à droite de la télé, allume le PC, le met en
 - Allumer : le réveil par le réseau (Wake-on-LAN) doit être activé sur le PC.
 - Mode PC : la même bibliothèque en plein écran sur le PC, pour y jouer à la manette.
 - L’icône près de l’horloge de Windows ouvre le mode PC, coupe le streaming ou lance l’assistant avec Windows.
-- Températures et performances, dans la page Ce PC : une fenêtre montre la température et la charge du processeur et de la carte graphique. Avec deux écrans, elle s’ouvre sur le deuxième, même en jeu ; avec un seul, quand aucun jeu n’est lancé. La température du processeur demande que MSI Afterburner soit ouvert.
+- Températures et performances, dans la page Ce PC : une fenêtre montre la température et la charge du processeur et de la carte graphique. Avec deux écrans, elle s’ouvre sur le deuxième, même en jeu ; avec un seul, quand aucun jeu n’est lancé. La température du processeur demande que MSI Afterburner soit ouvert. Un bouton l’installe et l’ouvre.
 
 Pendant une partie lancée depuis la télé, un rideau cache le bureau Windows. Si un jeu tarde à s’ouvrir, par exemple sur un disque dur ancien, patiente : il passe devant dès que sa fenêtre s’ouvre.
 
