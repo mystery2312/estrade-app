@@ -144,6 +144,8 @@ Während eines vom Fernseher gestarteten Spiels verdeckt ein Vorhang den Windows
 
 App und Assistent aktualisieren sich selbst. Von Hand suchen: „Nach Update suchen“ in den Einstellungen des Fernsehers oder unter der Versionsnummer im Assistenten.
 
+Willst du Neues vor allen anderen testen? Schalte im Assistenten unter der Versionsnummer „Beta-Version“ ein und klicke dann auf „Jetzt neu starten“. Sie hat manchmal Fehler. Schalte sie aus, um die normale Version zurückzubekommen: Deine Spiele und dein gekoppelter Fernseher bleiben erhalten. Auf dem Fernseher findest du den Schalter „Beta-Version“ in den Einstellungen unter App: Die Beta wird neben der normalen App installiert, einmal mit dem PC gekoppelt, und danach wechselt der Schalter zwischen beiden. Stelle PC und Fernseher immer zusammen um: So vermeidest du Fehler und nutzt alle Funktionen.
+
 ## Batocera
 
 Ein Batocera-PC kann den Windows-PC ersetzen. Diese Version ist neu und noch experimentell.

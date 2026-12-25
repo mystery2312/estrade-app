@@ -144,6 +144,8 @@ Durante una partita avviata dalla TV, un sipario nasconde il desktop di Windows.
 
 L’app e l’assistente si aggiornano da soli. Per cercare a mano: «Cerca un aggiornamento» nelle impostazioni della TV, o sotto il numero di versione nell’assistente.
 
+Vuoi provare le novità prima di tutti? Nell’assistente, attiva «Versione beta» sotto il numero di versione, poi fai clic su «Riavvia ora». A volte ha qualche bug. Disattivala per tornare alla versione normale: i tuoi giochi e la TV associata restano al loro posto. Sulla TV, l’interruttore «Versione beta» è in Impostazioni, App: la beta si installa accanto all’app normale, va associata una volta al PC, poi l’interruttore passa dall’una all’altra. Cambia sempre PC e TV insieme: eviti bug e usi tutte le funzioni.
+
 ## Batocera
 
 Un PC Batocera può sostituire il PC Windows. Questa versione è nuova e ancora sperimentale.

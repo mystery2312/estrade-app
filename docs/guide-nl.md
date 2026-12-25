@@ -144,6 +144,8 @@ Tijdens een game die vanaf de tv is gestart, verbergt een gordijn het Windows-bu
 
 De app en de assistent werken zichzelf bij. Handmatig zoeken: ‘Naar update zoeken’ in de instellingen van de tv, of onder het versienummer in de assistent.
 
+Wil je nieuwe functies eerder proberen dan anderen? Zet in de assistent “Bètaversie” aan onder het versienummer en klik op “Nu opnieuw starten”. Soms zitten er fouten in. Zet de schakelaar uit om de normale versie terug te krijgen: je games en je gekoppelde tv blijven staan. Op de tv staat de schakelaar “Bètaversie” bij Instellingen, App: de bèta wordt naast de gewone app geïnstalleerd, moet één keer met de pc worden gekoppeld, en daarna wissel je met de schakelaar. Wijzig altijd de pc en de tv samen: zo voorkom je fouten en gebruik je alle functies.
+
 ## Batocera
 
 Een Batocera-pc kan de Windows-pc vervangen. Deze versie is nieuw en nog experimenteel.

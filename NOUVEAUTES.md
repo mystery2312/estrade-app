@@ -1,5 +1,9 @@
 # Nouveautés
 
+## App 2.1.2 · Assistant 2.12.3 · Batocera 1.1.1 · Steam Deck 1.0.0 · Switch 1.0.0
+
+- **Version normale ou bêta, au choix** : dans l'assistant Windows, sous le numéro de version, l'interrupteur « Version bêta » donne les nouveautés avant tout le monde, avec parfois des bugs. L'éteindre remet la version normale. Sur la télé, le même interrupteur est dans Paramètres, Application : la bêta s'installe à côté de l'app normale, à associer une fois au PC. Change les deux ensemble.
+
 ## App 2.1.1 · Assistant 2.12.2 · Batocera 1.1.1 · Steam Deck 1.0.0 · Switch 1.0.0
 
 - **Température du processeur** : le bouton pour installer MSI Afterburner s'affiche bien quand il n'est pas sur le PC. À sa place, un bouton « Ouvrir » échouait avec un message d'erreur.

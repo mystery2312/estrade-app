@@ -144,6 +144,8 @@ During a game started from the TV, a curtain hides the Windows desktop. If a gam
 
 The app and the assistant update themselves. To check by hand: “Check for updates” in the TV settings, or under the version number in the assistant.
 
+Want to try new features before everyone else? In the assistant, turn on “Beta version” under the version number, then click “Restart now”. It sometimes has bugs. Turn the switch off to get the normal version back: your games and your paired TV stay in place. On the TV, the “Beta version” switch is in Settings, App: the beta installs next to the normal app, needs pairing with the PC once, and then the switch takes you from one to the other. Always change the PC and the TV together: you avoid bugs and get every feature.
+
 ## Batocera
 
 A Batocera PC can replace the Windows PC. This version is new and still experimental.

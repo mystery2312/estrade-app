@@ -144,6 +144,8 @@ Durante una partida iniciada desde la tele, una cortina oculta el escritorio de 
 
 La app y el asistente se actualizan solos. Para buscar a mano: «Buscar una actualización» en los ajustes de la tele, o debajo del número de versión en el asistente.
 
+¿Quieres probar las novedades antes que nadie? En el asistente, activa «Versión beta» bajo el número de versión y haz clic en «Reiniciar ahora». A veces tiene errores. Desactívala para recuperar la versión normal: tus juegos y tu tele vinculada se conservan. En la tele, el interruptor «Versión beta» está en Ajustes, Aplicación: la beta se instala junto a la app normal, se vincula una vez con el PC y después el interruptor cambia de una a otra. Cambia siempre el PC y la tele a la vez: evitas errores y aprovechas todas las funciones.
+
 ## Batocera
 
 Un PC con Batocera puede sustituir al PC con Windows. Esta versión es nueva y todavía experimental.

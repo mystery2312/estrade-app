@@ -144,6 +144,8 @@ Pendant une partie lancée depuis la télé, un rideau cache le bureau Windows. 
 
 L’app et l’assistant se mettent à jour seuls. Pour chercher à la main : « Rechercher une mise à jour » dans les réglages de la télé, ou sous le numéro de version dans l’assistant.
 
+Envie d’essayer les nouveautés avant tout le monde ? Dans l’assistant, allume « Version bêta » sous le numéro de version, puis clique sur « Redémarrer maintenant ». Elle a parfois des bugs. Éteins l’interrupteur pour retrouver la version normale : tes jeux et ta télé associée restent en place. Sur la télé, l’interrupteur « Version bêta » est dans Paramètres, Application : la bêta s’installe à côté de l’app normale, à associer une fois au PC, puis il passe de l’une à l’autre. Change toujours le PC et la télé ensemble : tu évites des bugs et tu profites de toutes les fonctions.
+
 ## Batocera
 
 Un PC sous Batocera peut remplacer le PC Windows. Cette version est nouvelle et encore expérimentale.
