@@ -1,5 +1,10 @@
 # Nouveautés
 
+## App 2.1.1 · Assistant 2.12.2 · Batocera 1.1.1 · Steam Deck 1.0.0 · Switch 1.0.0
+
+- **Température du processeur** : le bouton pour installer MSI Afterburner s'affiche bien quand il n'est pas sur le PC. À sa place, un bouton « Ouvrir » échouait avec un message d'erreur.
+- **Console des jeux sur la télé** : les jeux dont l'image a été choisie dans Sunshine, ou dont le fichier a changé de place, retrouvent leur logo et leur filtre. Ouvre l'assistant une fois pour les mettre à jour.
+
 ## App 2.1.1 · Assistant 2.12.1 · Batocera 1.1.1 · Steam Deck 1.0.0 · Switch 1.0.0
 
 - **Température de la carte graphique** : elle ne reste plus à 0° sur certaines cartes NVIDIA anciennes, comme la GTX 760.
