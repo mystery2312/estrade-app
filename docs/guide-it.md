@@ -21,7 +21,7 @@ L’assistente è un unico file, Estrade-PC.exe, senza installazione.
 4. Scegli un nome utente e una password per proteggere l’accesso a Sunshine. Restano su questo PC.
 5. Attiva i controller quando l’assistente lo propone: installa il driver gratuito ViGEmBus.
 
-L’assistente ha quattro pagine: Questo PC (stato, sospensione e spegnimento, aiuto), I miei giochi, Emulatori e La mia TV (associazione).
+L’assistente ha cinque pagine: Questo PC (stato, sospensione e spegnimento, aiuto), I miei giochi, Emulatori, La mia TV (associazione) e Plugin.
 
 ## Installare l’app sulla TV
 
@@ -48,7 +48,7 @@ Se l’associazione non riesce, fai clic su «Sblocca» nella pagina La mia TV, 
 
 ## Aggiungere giochi PC
 
-I giochi Steam, Epic e GOG vengono trovati da soli: basta scegliere quali mostrare sulla TV.
+I giochi Steam, Epic, GOG, Xbox, EA, Ubisoft, Battle.net e Amazon vengono trovati da soli: basta scegliere quali mostrare sulla TV.
 
 1. Apri la pagina I miei giochi dell’assistente.
 2. Fai clic su un gioco per aggiungerlo alla TV o toglierlo. I giochi presenti sulla TV sono contornati di giallo.
@@ -66,7 +66,7 @@ Per le console più comuni, l’assistente installa l’emulatore e crea la cart
 
 1. Nella pagina Emulatori, fai clic su «Installa emulatori», spunta le tue console, poi «Installa».
 2. Metti i giochi nella loro cartella: il pulsante «Cartella» la apre.
-3. Fai clic su «Apri» per configurare il controller una volta e scegliere il BIOS della tua console, se l’emulatore lo chiede.
+3. Fai clic su «Apri» una volta e scegli il BIOS della tua console, se l’emulatore lo chiede. Quando torni, Estrade imposta il controller.
 4. Aggiungi i giochi alla TV in I miei giochi.
 
 Hai già i giochi da qualche parte? «Cerca in una cartella» riconosce le console e collega ogni cartella, senza spostare i tuoi file.
@@ -79,7 +79,23 @@ Per un emulatore che hai già o che non è nell’elenco:
 
 Gli emulatori PS4, PS5 e Xbox One sono sperimentali: avviano ancora pochi giochi. Per un emulatore sconosciuto, indica i tipi di file e le opzioni in «Impostazioni di avvio».
 
-Configura i controller una volta in ogni emulatore, scegliendo un controller Xbox (XInput). Preferisci «finestra senza bordi» allo schermo intero esclusivo.
+Estrade imposta il controller nella maggior parte degli emulatori: pagina Emulatori, «Imposta i controller». Apri prima l’emulatore una volta, così crea le sue impostazioni. Preferisci «finestra senza bordi» allo schermo intero esclusivo.
+
+## Impostazioni e PC modesti
+
+L’assistente guarda processore, memoria e scheda grafica, poi sceglie da solo le impostazioni adatte. Per cambiarle, apri la pagina Questo PC e clicca su “Apri le impostazioni”.
+
+- “Alleggerisci tutto” spegne ciò che non è indispensabile e chiede meno lavoro al PC.
+- “Tutto automatico” lascia di nuovo scegliere all’assistente.
+- “Schermo per la TV” aggiunge uno schermo virtuale alla risoluzione della tua TV, acceso solo durante la partita. Serve Windows 10 versione 2004 o successiva.
+
+## Plugins
+
+Aggiunte per l’assistente Windows, da installare con un clic nella sua pagina Plugin. Ognuna dichiara cosa può fare e non ha accesso ai tuoi file né ai tuoi programmi.
+
+Puoi anche installare un file .zip preso altrove, a tuo rischio: Estrade controlla solo i plugin del catalogo.
+
+[Vedi il catalogo](https://estrade-gaming.duckdns.org/plugins-catalogue.html) · [Creare un plugin](https://estrade-gaming.duckdns.org/plugins.html)
 
 ## Copertine
 
@@ -93,12 +109,12 @@ Senza copertina, passa il mouse sul gioco in I miei giochi e fai clic sulla mati
 
 ## Giocare con il controller
 
-Nei menu di Estrade, ogni controller conferma con il proprio pulsante, e i pulsanti mostrati in basso seguono il controller in uso.
+Nei menu di Estrade, il pulsante in basso conferma su ogni controller, e l’aiuto in fondo allo schermo mostra i pulsanti di un controller Xbox.
 
 | Azione | Xbox | PlayStation | Nintendo | Telecomando |
 | --- | --- | --- | --- | --- |
-| **Conferma** | A | ✕ | A (B in modalità Xbox) | OK |
-| **Indietro** | B | ○ | B (A in modalità Xbox) | Indietro |
+| **Conferma** | A | ✕ | B (in basso) | OK |
+| **Indietro** | B | ○ | A (a destra) | Indietro |
 | **Opzioni del gioco** | Y | △ | X | Pressione lunga su OK |
 | **Cercare un gioco** | X | □ | Y | Lente in alto |
 | **Cambiare console** | LB / RB | L1 / R1 | L / R | Loghi in alto |
@@ -106,11 +122,13 @@ Nei menu di Estrade, ogni controller conferma con il proprio pulsante, e i pulsa
 
 Il menu Estrade in gioco si apre tenendo premuti i due pulsanti. Permette di tornare alla schermata principale senza chiudere il gioco, di uscire dal gioco o di inviare al PC il pulsante Xbox, Esc o Alt + Tab.
 
-Modalità Xbox, attiva per impostazione predefinita: il PC vede tutti i controller come controller Xbox, e i menu di Estrade fanno lo stesso. I pulsanti mostrati sono quelli di un controller Xbox, e il pulsante in basso conferma, B su un controller Nintendo.
+Il PC vede tutti i controller come controller Xbox: i giochi mostrano quindi i pulsanti Xbox, anche con un controller PlayStation o Nintendo.
 
-In gioco è il gioco a decidere i pulsanti. «Inverti A/B e X/Y», nelle impostazioni della TV, scambia i pulsanti per il gioco; in modalità Xbox, anche i menu si adeguano.
+In gioco è il gioco a decidere i pulsanti. «Inverti A/B e X/Y», nelle impostazioni della TV, scambia i pulsanti per il gioco e per i menu.
 
 Ogni controller diventa un giocatore, quattro per la maggior parte dei giochi. «Prova dei controller», nelle impostazioni, verifica i pulsanti o li riassegna.
+
+Il driver dei controller si sceglie nelle impostazioni dell’assistente: ViGEmBus, la scelta iniziale, o il driver libero di Estrade, ancora sperimentale. In caso di problemi, rimetti ViGEmBus.
 
 ## Impostazioni e rete
 

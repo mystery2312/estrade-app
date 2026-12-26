@@ -1,0 +1,14 @@
+{
+  "api": 1,
+  "id": "romm",
+  "name": "RomM",
+  "version": "1.0.1",
+  "author": "Estrade",
+  "description": { "en": "Shows the library of your own RomM server and downloads a game into the right emulator folder.", "fr": "Montre la bibliothèque de ton serveur RomM et télécharge un jeu dans le bon dossier d’émulateur.", "nl": "Toont de bibliotheek van je eigen RomM-server en downloadt een game naar de juiste emulatormap.", "de": "Zeigt die Bibliothek deines RomM-Servers und lädt ein Spiel in den richtigen Emulator-Ordner.", "es": "Muestra la biblioteca de tu servidor RomM y descarga un juego en la carpeta del emulador correcto.", "it": "Mostra la libreria del tuo server RomM e scarica un gioco nella cartella dell’emulatore giusto." },
+  "homepage": "https://github.com/rommapp/romm",
+  "permissions": ["library"],
+  "settings": [
+    { "key": "server", "type": "url", "label": { "en": "Address of your RomM server", "fr": "Adresse de ton serveur RomM", "nl": "Adres van je RomM-server", "de": "Adresse deines RomM-Servers", "es": "Dirección de tu servidor RomM", "it": "Indirizzo del tuo server RomM" }, "help": { "en": "For example http://192.168.1.20:8080", "fr": "Par exemple http://192.168.1.20:8080", "nl": "Bijvoorbeeld http://192.168.1.20:8080", "de": "Zum Beispiel http://192.168.1.20:8080", "es": "Por ejemplo http://192.168.1.20:8080", "it": "Per esempio http://192.168.1.20:8080" } },
+    { "key": "token", "type": "password", "label": { "en": "Client API token", "fr": "Jeton d’API client", "nl": "API-token voor clients", "de": "Client-API-Token", "es": "Token de API de cliente", "it": "Token API client" }, "help": { "en": "Create it in RomM, in your profile. It starts with rmm_ and only needs to read games (roms.read).", "fr": "À créer dans RomM, dans ton profil. Il commence par rmm_ et doit seulement pouvoir lire les jeux (roms.read).", "nl": "Maak hem in RomM, in je profiel. Hij begint met rmm_ en hoeft alleen games te lezen (roms.read).", "de": "In RomM in deinem Profil erstellen. Er beginnt mit rmm_ und muss nur Spiele lesen dürfen (roms.read).", "es": "Créalo en RomM, en tu perfil. Empieza por rmm_ y solo necesita leer los juegos (roms.read).", "it": "Crealo in RomM, nel tuo profilo. Inizia con rmm_ e deve solo poter leggere i giochi (roms.read)." } }
+  ]
+}

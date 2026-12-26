@@ -1,0 +1,28 @@
+name: Mettre à jour un plugin / Update a plugin
+description: Ton plugin est déjà au catalogue et tu as publié une nouvelle version / Your plugin is in the catalogue and you published a new version
+title: "[Plugin maj] "
+body:
+  - type: markdown
+    attributes:
+      value: "Avant : augmente `version` dans plugin.json, puis publie une version (« release ») sur le dépôt GitHub du plugin, avec le .zip. / First: raise `version` in plugin.json, then publish a release on the plugin's GitHub repository, with the .zip."
+  - type: input
+    id: plugin
+    attributes:
+      label: Identifiant du plugin / Plugin id
+      description: Le champ `id` de plugin.json / The `id` field in plugin.json
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Nouvelle version / New version
+      placeholder: "1.1.0"
+    validations:
+      required: true
+  - type: textarea
+    id: quoi
+    attributes:
+      label: Qu'est-ce qui change ? / What changes?
+      description: Dis surtout s'il demande une nouvelle permission ou un nouveau site. / Above all, say if it asks for a new permission or a new site.
+    validations:
+      required: true

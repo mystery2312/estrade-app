@@ -21,7 +21,7 @@ Der Assistent ist eine einzige Datei, Estrade-PC.exe, ohne Installation.
 4. Wähle einen Benutzernamen und ein Passwort, um den Zugang zu Sunshine zu schützen. Sie bleiben auf diesem PC.
 5. Aktiviere die Controller, wenn der Assistent es anbietet: Er installiert den kostenlosen Treiber ViGEmBus.
 
-Der Assistent hat vier Seiten: Dieser PC (Status, Ruhezustand und Herunterfahren, Hilfe), Meine Spiele, Emulatoren und Mein TV (Koppeln).
+Der Assistent hat fünf Seiten: Dieser PC (Status, Ruhezustand und Herunterfahren, Hilfe), Meine Spiele, Emulatoren, Mein TV (Koppeln) und Plugins.
 
 ## Die App auf dem Fernseher installieren
 
@@ -48,7 +48,7 @@ Schlägt das Koppeln fehl, klicke auf der Seite Mein TV auf „Freigeben“ und 
 
 ## PC-Spiele hinzufügen
 
-Spiele von Steam, Epic und GOG werden automatisch gefunden: Wähle einfach aus, welche auf dem Fernseher erscheinen.
+Spiele von Steam, Epic, GOG, Xbox, EA, Ubisoft, Battle.net und Amazon werden automatisch gefunden: Wähle einfach aus, welche auf dem Fernseher erscheinen.
 
 1. Öffne die Seite Meine Spiele des Assistenten.
 2. Klicke auf ein Spiel, um es zum Fernseher hinzuzufügen oder zu entfernen. Spiele auf dem Fernseher sind gelb umrandet.
@@ -66,7 +66,7 @@ Für die gängigsten Konsolen installiert der Assistent den Emulator und legt de
 
 1. Klicke auf der Seite Emulatoren auf „Emulatoren installieren“, hake deine Konsolen an und klicke auf „Installieren“.
 2. Lege deine Spiele in ihren Ordner: Die Schaltfläche „Ordner“ öffnet ihn.
-3. Klicke auf „Öffnen“, um deinen Controller einmal einzurichten und, falls der Emulator danach fragt, das BIOS deiner eigenen Konsole zu wählen.
+3. Klicke einmal auf „Öffnen“ und wähle das BIOS deiner eigenen Konsole, falls der Emulator danach fragt. Wenn du zurückkommst, richtet Estrade deinen Controller ein.
 4. Füge die Spiele unter Meine Spiele zum Fernseher hinzu.
 
 Liegen deine Spiele schon irgendwo? „Ordner durchsuchen“ erkennt die Konsolen und verknüpft jeden Ordner, ohne deine Dateien zu verschieben.
@@ -79,7 +79,23 @@ Für einen Emulator, den du schon hast oder der nicht in der Liste steht:
 
 Die Emulatoren für PS4, PS5 und Xbox One sind experimentell: Sie starten noch wenige Spiele. Für einen unbekannten Emulator gib seine Dateitypen und Optionen unter „Starteinstellungen“ an.
 
-Richte die Controller einmal in jedem Emulator ein und wähle einen Xbox-Controller (XInput). Bevorzuge „randloses Fenster“ statt exklusivem Vollbild.
+Estrade richtet den Controller in den meisten Emulatoren ein: Seite Emulatoren, „Controller einrichten“. Öffne den Emulator vorher einmal, damit er seine Einstellungen anlegt. Bevorzuge „randloses Fenster“ statt exklusivem Vollbild.
+
+## Einstellungen und schwächere PCs
+
+Der Assistent prüft Prozessor, Arbeitsspeicher und Grafikkarte und wählt dann selbst passende Einstellungen. Zum Ändern öffnest du die Seite Dieser PC und klickst auf „Einstellungen öffnen“.
+
+- „Alles abspecken“ schaltet ab, was nicht unbedingt nötig ist, und entlastet den PC.
+- „Alles automatisch“ überlässt die Wahl wieder dem Assistenten.
+- „Bildschirm für den Fernseher“ fügt einen virtuellen Bildschirm in der Auflösung deines Fernsehers hinzu, der nur beim Spielen an ist. Nötig ist Windows 10 Version 2004 oder neuer.
+
+## Plugins
+
+Erweiterungen für den Windows-Assistenten, mit einem Klick auf der Seite Plugins installiert. Jedes Plugin nennt, was es darf, und hat keinen Zugriff auf deine Dateien oder Programme.
+
+Du kannst auch eine .zip-Datei von anderswo installieren, auf eigene Gefahr: Estrade prüft nur die Plugins aus dem Katalog.
+
+[Katalog ansehen](https://estrade-gaming.duckdns.org/plugins-catalogue.html) · [Ein Plugin erstellen](https://estrade-gaming.duckdns.org/plugins.html)
 
 ## Cover
 
@@ -93,12 +109,12 @@ Ohne Cover fahre in Meine Spiele mit der Maus über das Spiel und klicke auf den
 
 ## Mit dem Controller spielen
 
-In den Menüs von Estrade bestätigt jeder Controller mit seiner eigenen Taste, und die Tasten unten im Bild folgen dem benutzten Controller.
+In den Menüs von Estrade bestätigt bei jedem Controller die untere Taste, und die Hilfe unten im Bild zeigt die Tasten eines Xbox-Controllers.
 
 | Aktion | Xbox | PlayStation | Nintendo | Fernbedienung |
 | --- | --- | --- | --- | --- |
-| **Bestätigen** | A | ✕ | A (B im Xbox-Modus) | OK |
-| **Zurück** | B | ○ | B (A im Xbox-Modus) | Zurück |
+| **Bestätigen** | A | ✕ | B (unten) | OK |
+| **Zurück** | B | ○ | A (rechts) | Zurück |
 | **Spieloptionen** | Y | △ | X | OK lange drücken |
 | **Spiel suchen** | X | □ | Y | Lupe oben |
 | **Konsole wechseln** | LB / RB | L1 / R1 | L / R | Logos oben |
@@ -106,11 +122,13 @@ In den Menüs von Estrade bestätigt jeder Controller mit seiner eigenen Taste, 
 
 Das Estrade-Menü im Spiel öffnet sich, wenn du beide Tasten gedrückt hältst. Damit kehrst du zum Startbildschirm zurück, ohne das Spiel zu schließen, beendest das Spiel oder schickst die Xbox-Taste, Esc oder Alt + Tab an den PC.
 
-Xbox-Modus, standardmäßig aktiv: Der PC sieht alle Controller als Xbox-Controller, und die Menüs von Estrade machen es genauso. Angezeigt werden die Tasten eines Xbox-Controllers, und die untere Taste bestätigt, B bei einem Nintendo-Controller.
+Der PC sieht jeden Controller als Xbox-Controller: Spiele zeigen also Xbox-Tasten, auch mit einem PlayStation- oder Nintendo-Controller.
 
-Im Spiel entscheidet das Spiel über die Tasten. „A/B und X/Y tauschen“ in den Einstellungen des Fernsehers tauscht die Tasten für das Spiel; im Xbox-Modus folgen auch die Menüs.
+Im Spiel entscheidet das Spiel über die Tasten. „A/B und X/Y tauschen“ in den Einstellungen des Fernsehers tauscht die Tasten für das Spiel und für die Menüs.
 
 Jeder Controller wird ein Spieler, vier bei den meisten Spielen. „Controller-Test“ in den Einstellungen prüft die Tasten oder belegt sie neu.
+
+Den Controller-Treiber wählst du in den Einstellungen des Assistenten: ViGEmBus, die Vorgabe, oder den freien Treiber von Estrade, der noch experimentell ist. Bei Problemen stelle ViGEmBus wieder ein.
 
 ## Einstellungen und Netzwerk
 

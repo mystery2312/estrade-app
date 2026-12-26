@@ -21,7 +21,7 @@ L’assistant est un seul fichier, Estrade-PC.exe, sans installation.
 4. Choisis un identifiant et un mot de passe pour protéger l’accès à Sunshine. Ils restent sur ce PC.
 5. Active les manettes quand l’assistant le propose : il installe le pilote gratuit ViGEmBus.
 
-L’assistant a quatre pages : Ce PC (état, veille et arrêt, aide), Mes jeux, Émulateurs et Ma télé (association).
+L’assistant a cinq pages : Ce PC (état, veille et arrêt, aide), Mes jeux, Émulateurs, Ma télé (association) et Plugins.
 
 ## Installer l’app sur la télé
 
@@ -48,7 +48,7 @@ Si l’association échoue, clique sur « Débloquer » dans la page Ma télé, 
 
 ## Ajouter des jeux PC
 
-Les jeux Steam, Epic et GOG sont trouvés tout seuls : il suffit de choisir ceux à afficher sur la télé.
+Les jeux Steam, Epic, GOG, Xbox, EA, Ubisoft, Battle.net et Amazon sont trouvés tout seuls : il suffit de choisir ceux à afficher sur la télé.
 
 1. Ouvre la page Mes jeux de l’assistant.
 2. Clique sur un jeu pour l’ajouter à la télé ou l’en retirer. Les jeux présents sur la télé sont entourés en jaune.
@@ -66,7 +66,7 @@ Pour les consoles les plus courantes, l’assistant installe l’émulateur et c
 
 1. Dans la page Émulateurs, clique sur « Installer des émulateurs », coche tes consoles, puis « Installer ».
 2. Mets tes jeux dans leur dossier : le bouton « Dossier » l’ouvre.
-3. Clique sur « Ouvrir » pour régler ta manette une fois, et choisir le BIOS de ta propre console si l’émulateur en demande un.
+3. Clique sur « Ouvrir » une fois, et choisis le BIOS de ta propre console si l’émulateur en demande un. En revenant, Estrade règle ta manette.
 4. Ajoute les jeux à la télé dans Mes jeux.
 
 Tes jeux sont déjà rangés quelque part ? « Chercher dans un dossier » reconnaît les consoles et relie chaque dossier, sans déplacer tes fichiers.
@@ -79,7 +79,23 @@ Pour un émulateur que tu as déjà, ou qui n’est pas dans la liste :
 
 Les émulateurs PS4, PS5 et Xbox One sont expérimentaux : ils lancent encore peu de jeux. Pour un émulateur inconnu, indique ses types de fichiers et ses options dans « Réglages de lancement ».
 
-Règle les manettes une fois dans chaque émulateur, en choisissant une manette Xbox (XInput). Préfère le mode « fenêtré sans bordure » au plein écran exclusif.
+Estrade règle la manette dans la plupart des émulateurs : page Émulateurs, « Régler les manettes ». Ouvre d’abord l’émulateur une fois, pour qu’il crée ses réglages. Préfère le mode « fenêtré sans bordure » au plein écran exclusif.
+
+## Réglages et petits PC
+
+L’assistant regarde le processeur, la mémoire et la carte graphique, puis choisit seul des réglages adaptés. Pour les changer, ouvre la page Ce PC et clique sur « Voir les réglages ».
+
+- « Tout alléger » coupe ce qui n’est pas indispensable et demande moins de travail au PC.
+- « Tout automatique » laisse de nouveau l’assistant choisir.
+- « Écran pour la télé » ajoute un écran virtuel à la définition de ta télé, allumé seulement pendant la partie. Il faut Windows 10 version 2004 ou plus récent.
+
+## Plugins
+
+Des ajouts pour l’assistant Windows, à installer en un clic dans sa page Plugins. Chacun annonce ce qu’il peut faire, et n’a accès ni à tes fichiers ni à tes programmes.
+
+Tu peux aussi installer un fichier .zip venu d’ailleurs, à tes risques et périls : Estrade ne contrôle que les plugins du catalogue.
+
+[Voir le catalogue](https://estrade-gaming.duckdns.org/plugins-catalogue.html) · [Créer un plugin](https://estrade-gaming.duckdns.org/plugins.html)
 
 ## Jaquettes
 
@@ -93,12 +109,12 @@ Sans jaquette, passe la souris sur le jeu dans Mes jeux et clique sur le crayon 
 
 ## Jouer à la manette
 
-Dans les menus d’Estrade, chaque manette valide avec son propre bouton, et les boutons affichés en bas de l’écran suivent la manette utilisée.
+Dans les menus d’Estrade, le bouton du bas valide sur toutes les manettes, et l’aide en bas de l’écran montre les boutons d’une manette Xbox.
 
 | Action | Xbox | PlayStation | Nintendo | Télécommande |
 | --- | --- | --- | --- | --- |
-| **Valider** | A | ✕ | A (B en mode Xbox) | OK |
-| **Retour** | B | ○ | B (A en mode Xbox) | Retour |
+| **Valider** | A | ✕ | B (en bas) | OK |
+| **Retour** | B | ○ | A (à droite) | Retour |
 | **Options du jeu** | Y | △ | X | Appui long sur OK |
 | **Rechercher un jeu** | X | □ | Y | Loupe en haut |
 | **Changer de console** | LB / RB | L1 / R1 | L / R | Logos en haut |
@@ -106,11 +122,13 @@ Dans les menus d’Estrade, chaque manette valide avec son propre bouton, et les
 
 Le menu Estrade en jeu s’ouvre en maintenant les deux boutons. Il permet de revenir à l’accueil sans fermer le jeu, de quitter le jeu, ou d’envoyer le bouton Xbox, Échap ou Alt + Tab au PC.
 
-Mode Xbox, activé par défaut : le PC voit toutes les manettes comme des manettes Xbox, et les menus d’Estrade font pareil. Les boutons affichés sont ceux d’une manette Xbox, et le bouton du bas valide, B sur une manette Nintendo.
+Le PC voit toutes les manettes comme des manettes Xbox : les jeux affichent donc les boutons Xbox, même avec une manette PlayStation ou Nintendo.
 
-En jeu, c’est le jeu qui décide des boutons. « Inverser A/B et X/Y », dans les réglages de la télé, échange les boutons pour le jeu ; en mode Xbox, les menus suivent aussi.
+En jeu, c’est le jeu qui décide des boutons. « Inverser A/B et X/Y », dans les réglages de la télé, échange les boutons pour le jeu et pour les menus.
 
 Chaque manette devient un joueur, quatre pour la plupart des jeux. « Essai des manettes », dans les réglages, vérifie les boutons ou les réattribue.
+
+Le pilote de manette se choisit dans les réglages de l’assistant : ViGEmBus, le choix de départ, ou le pilote libre d’Estrade, encore expérimental. En cas de souci, remets ViGEmBus.
 
 ## Réglages et réseau
 

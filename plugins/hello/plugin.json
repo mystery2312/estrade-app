@@ -1,0 +1,10 @@
+{
+  "api": 1,
+  "id": "hello",
+  "name": "Hello",
+  "version": "1.0.1",
+  "author": "Estrade",
+  "description": { "en": "The smallest useful plugin: counts your games.", "fr": "Le plus petit plugin utile : compte tes jeux.", "nl": "De kleinste nuttige plug-in: telt je games.", "de": "Das kleinste nützliche Plugin: zählt deine Spiele.", "es": "El plugin útil más pequeño: cuenta tus juegos.", "it": "Il più piccolo plugin utile: conta i tuoi giochi." },
+  "permissions": ["games"],
+  "settings": [{ "key": "who", "type": "text", "label": { "en": "Your name", "fr": "Ton prénom", "nl": "Je voornaam", "de": "Dein Vorname", "es": "Tu nombre", "it": "Il tuo nome" }, "default": "" }]
+}

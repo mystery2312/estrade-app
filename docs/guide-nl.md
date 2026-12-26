@@ -21,7 +21,7 @@ De assistent is één bestand, Estrade-PC.exe, zonder installatie.
 4. Kies een gebruikersnaam en een wachtwoord om de toegang tot Sunshine te beveiligen. Ze blijven op deze pc.
 5. Schakel de controllers in wanneer de assistent dat voorstelt: hij installeert het gratis stuurprogramma ViGEmBus.
 
-De assistent heeft vier pagina’s: Deze pc (status, slaapstand en uitschakelen, hulp), Mijn games, Emulators en Mijn tv (koppelen).
+De assistent heeft vijf pagina’s: Deze pc (status, slaapstand en uitschakelen, hulp), Mijn games, Emulators, Mijn tv (koppelen) en Plugins.
 
 ## De app op de tv installeren
 
@@ -48,7 +48,7 @@ Mislukt het koppelen, klik dan op ‘Deblokkeren’ op de pagina Mijn tv en toon
 
 ## Pc-games toevoegen
 
-Steam-, Epic- en GOG-games worden vanzelf gevonden: kies gewoon welke je op de tv wilt zien.
+Games van Steam, Epic, GOG, Xbox, EA, Ubisoft, Battle.net en Amazon worden vanzelf gevonden: kies gewoon welke je op de tv wilt zien.
 
 1. Open de pagina Mijn games van de assistent.
 2. Klik op een game om hem aan de tv toe te voegen of te verwijderen. Games op de tv hebben een gele rand.
@@ -66,7 +66,7 @@ Voor de meest gebruikte consoles installeert de assistent de emulator en maakt h
 
 1. Klik op de pagina Emulators op ‘Emulators installeren’, vink je consoles aan en klik op ‘Installeren’.
 2. Zet je games in hun map: de knop ‘Map’ opent die.
-3. Klik op ‘Openen’ om je controller één keer in te stellen, en het BIOS van je eigen console te kiezen als de emulator daarom vraagt.
+3. Klik één keer op ‘Openen’ en kies het BIOS van je eigen console als de emulator daarom vraagt. Als je terugkomt, stelt Estrade je controller in.
 4. Voeg de games toe aan de tv in Mijn games.
 
 Staan je games al ergens? ‘In een map zoeken’ herkent de consoles en koppelt elke map, zonder je bestanden te verplaatsen.
@@ -79,7 +79,23 @@ Voor een emulator die je al hebt of die niet in de lijst staat:
 
 De emulators voor PS4, PS5 en Xbox One zijn experimenteel: ze starten nog maar weinig games. Geef voor een onbekende emulator de bestandstypen en opties op bij ‘Startinstellingen’.
 
-Stel de controllers één keer in elke emulator in en kies een Xbox-controller (XInput). Kies liever ‘randloos venster’ dan exclusief volledig scherm.
+Estrade stelt de controller in de meeste emulators in: pagina Emulators, ‘Controllers instellen’. Open de emulator eerst één keer, zodat hij zijn instellingen aanmaakt. Kies liever ‘randloos venster’ dan exclusief volledig scherm.
+
+## Instellingen en bescheiden pc’s
+
+De assistent bekijkt de processor, het geheugen en de grafische kaart en kiest dan zelf passende instellingen. Wil je ze wijzigen, open dan de pagina Deze pc en klik op ‘Instellingen openen’.
+
+- ‘Alles lichter maken’ schakelt uit wat niet nodig is en vraagt minder werk van de pc.
+- ‘Alles automatisch’ laat de assistent weer kiezen.
+- ‘Scherm voor de tv’ voegt een virtueel scherm toe met de resolutie van je tv, alleen aan tijdens het spelen. Windows 10 versie 2004 of nieuwer is nodig.
+
+## Plugins
+
+Uitbreidingen voor de Windows-assistent, met één klik te installeren op de pagina Plugins. Elke plugin zegt wat hij kan doen en heeft geen toegang tot je bestanden of programma’s.
+
+Je kunt ook een .zip-bestand van elders installeren, op eigen risico: Estrade controleert alleen de plugins uit de catalogus.
+
+[Catalogus bekijken](https://estrade-gaming.duckdns.org/plugins-catalogue.html) · [Een plugin maken](https://estrade-gaming.duckdns.org/plugins.html)
 
 ## Covers
 
@@ -93,12 +109,12 @@ Zonder cover beweeg je de muis over de game in Mijn games en klik je op het potl
 
 ## Spelen met een controller
 
-In de menu’s van Estrade bevestigt elke controller met zijn eigen knop, en de knoppen onder in beeld volgen de gebruikte controller.
+In de menu’s van Estrade bevestigt de onderste knop op elke controller, en de hulp onder in beeld toont de knoppen van een Xbox-controller.
 
 | Actie | Xbox | PlayStation | Nintendo | Afstandsbediening |
 | --- | --- | --- | --- | --- |
-| **Bevestigen** | A | ✕ | A (B in Xbox-modus) | OK |
-| **Terug** | B | ○ | B (A in Xbox-modus) | Terug |
+| **Bevestigen** | A | ✕ | B (onder) | OK |
+| **Terug** | B | ○ | A (rechts) | Terug |
 | **Game-opties** | Y | △ | X | Lang op OK drukken |
 | **Een game zoeken** | X | □ | Y | Vergrootglas bovenaan |
 | **Van console wisselen** | LB / RB | L1 / R1 | L / R | Logo’s bovenaan |
@@ -106,11 +122,13 @@ In de menu’s van Estrade bevestigt elke controller met zijn eigen knop, en de 
 
 Het Estrade-menu tijdens het spel open je door beide knoppen ingedrukt te houden. Je kunt er terug naar het startscherm zonder de game te sluiten, de game afsluiten, of de Xbox-knop, Esc of Alt + Tab naar de pc sturen.
 
-Xbox-modus, standaard aan: de pc ziet alle controllers als Xbox-controllers, en de menu’s van Estrade doen hetzelfde. De getoonde knoppen zijn die van een Xbox-controller, en de onderste knop bevestigt, B op een Nintendo-controller.
+De pc ziet elke controller als een Xbox-controller: games tonen dus Xbox-knoppen, ook met een PlayStation- of Nintendo-controller.
 
-In een game bepaalt de game wat de knoppen doen. ‘A/B en X/Y omwisselen’, in de instellingen van de tv, wisselt de knoppen voor de game; in Xbox-modus volgen de menu’s ook.
+In een game bepaalt de game wat de knoppen doen. ‘A/B en X/Y omwisselen’, in de instellingen van de tv, wisselt de knoppen voor de game en voor de menu’s.
 
 Elke controller wordt een speler, vier voor de meeste games. ‘Controllertest’, in de instellingen, controleert de knoppen of wijst ze opnieuw toe.
+
+Het stuurprogramma voor controllers kies je in de instellingen van de assistent: ViGEmBus, de standaard, of het vrije stuurprogramma van Estrade, nog experimenteel. Gaat er iets mis, zet dan ViGEmBus terug.
 
 ## Instellingen en netwerk
 

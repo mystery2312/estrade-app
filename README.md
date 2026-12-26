@@ -5,7 +5,7 @@
 
 ![L'accueil d'Estrade sur la télé](img/fr/accueil.webp)
 
-Estrade réunit tes jeux Steam, Epic, GOG et tes émulateurs sur une télé Android, et les lance à la manette. Le jeu tourne sur ton PC, la télé affiche l'image. C'est gratuit, sans compte et en six langues.
+Estrade réunit tes jeux Steam, Epic, GOG, Xbox, EA, Ubisoft, Battle.net, Amazon et tes émulateurs sur une télé Android, et les lance à la manette. Le jeu tourne sur ton PC, la télé affiche l'image. C'est gratuit, sans compte et en six langues.
 
 ## Télécharger
 
@@ -31,7 +31,7 @@ Les mises à jour arrivent ensuite toutes seules.
 
 Guide complet : [Français](docs/guide-fr.md) · [English](docs/guide-en.md) · [Nederlands](docs/guide-nl.md) · [Deutsch](docs/guide-de.md) · [Español](docs/guide-es.md) · [Italiano](docs/guide-it.md)
 
-[Nouveautés](NOUVEAUTES.md) · [Site](https://estrade-gaming.duckdns.org) · [Signaler un problème](https://github.com/mystery2312/estrade-app/issues/new/choose)
+[Plugins : en trouver, en créer](docs/plugins-fr.md) · [Nouveautés](NOUVEAUTES.md) · [Site](https://estrade-gaming.duckdns.org) · [Signaler un problème](https://github.com/mystery2312/estrade-app/issues/new/choose)
 
 ![Les jeux dans l'assistant Windows](img/fr/pc-jeux.webp)
 

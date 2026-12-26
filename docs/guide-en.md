@@ -21,7 +21,7 @@ The assistant is a single file, Estrade-PC.exe, with nothing to install.
 4. Choose a username and password to protect access to Sunshine. They stay on this PC.
 5. Turn on controllers when the assistant offers: it installs the free ViGEmBus driver.
 
-The assistant has four pages: This PC (status, sleep and shutdown, help), My games, Emulators and My TV (pairing).
+The assistant has five pages: This PC (status, sleep and shutdown, help), My games, Emulators, My TV (pairing) and Plugins.
 
 ## Install the app on the TV
 
@@ -48,7 +48,7 @@ If pairing fails, click “Unblock” on the My TV page, then show a new code.
 
 ## Add PC games
 
-Steam, Epic and GOG games are found automatically: just choose which ones to show on the TV.
+Steam, Epic, GOG, Xbox, EA, Ubisoft, Battle.net and Amazon games are found automatically: just choose which ones to show on the TV.
 
 1. Open the assistant’s My games page.
 2. Click a game to add it to the TV or remove it. Games on the TV are outlined in yellow.
@@ -66,7 +66,7 @@ For the most common consoles, the assistant installs the emulator and creates th
 
 1. On the Emulators page, click “Install emulators”, tick your consoles, then “Install”.
 2. Put your games in their folder: the “Folder” button opens it.
-3. Click “Open” to set up your controller once, and to choose the BIOS from your own console if the emulator asks for one.
+3. Click “Open” once, and choose the BIOS from your own console if the emulator asks for one. When you come back, Estrade sets up your controller.
 4. Add the games to the TV in My games.
 
 Are your games already stored somewhere? “Search a folder” recognises the consoles and links each folder without moving your files.
@@ -79,7 +79,23 @@ For an emulator you already have, or one that is not listed:
 
 The PS4, PS5 and Xbox One emulators are experimental: they still start few games. For an unknown emulator, enter its file types and options in “Launch settings”.
 
-Set up controllers once in each emulator, choosing an Xbox controller (XInput). Prefer “borderless windowed” to exclusive full screen.
+Estrade sets up the controller in most emulators: Emulators page, “Set up controllers”. Open the emulator once first, so that it creates its settings. Prefer “borderless windowed” to exclusive full screen.
+
+## Settings and modest PCs
+
+The assistant looks at the processor, memory and graphics card, then chooses suitable settings by itself. To change them, open the This PC page and click “Open settings”.
+
+- “Lighten everything” turns off what is not essential and asks less work of the PC.
+- “All automatic” lets the assistant choose again.
+- “Screen for the TV” adds a virtual screen at your TV’s resolution, on only while you play. It needs Windows 10 version 2004 or later.
+
+## Plugins
+
+Add-ons for the Windows assistant, installed in one click from its Plugins page. Each one states what it can do, and has no access to your files or your programs.
+
+You can also install a .zip file from elsewhere, at your own risk: Estrade only checks the plugins in the catalogue.
+
+[See the catalogue](https://estrade-gaming.duckdns.org/plugins-catalogue.html) · [Create a plugin](https://estrade-gaming.duckdns.org/plugins.html)
 
 ## Covers
 
@@ -93,12 +109,12 @@ With no cover, hover over the game in My games and click the pencil to choose a 
 
 ## Playing with a controller
 
-In Estrade’s menus, each controller confirms with its own button, and the buttons shown at the bottom of the screen follow the controller in use.
+In Estrade’s menus, the bottom button confirms on every controller, and the help at the bottom of the screen shows the buttons of an Xbox controller.
 
 | Action | Xbox | PlayStation | Nintendo | Remote |
 | --- | --- | --- | --- | --- |
-| **Confirm** | A | ✕ | A (B in Xbox mode) | OK |
-| **Back** | B | ○ | B (A in Xbox mode) | Back |
+| **Confirm** | A | ✕ | B (bottom) | OK |
+| **Back** | B | ○ | A (right) | Back |
 | **Game options** | Y | △ | X | Long press on OK |
 | **Search for a game** | X | □ | Y | Magnifying glass at the top |
 | **Change console** | LB / RB | L1 / R1 | L / R | Logos at the top |
@@ -106,11 +122,13 @@ In Estrade’s menus, each controller confirms with its own button, and the butt
 
 The Estrade in-game menu opens by holding both buttons. It lets you go back to the home screen without closing the game, quit the game, or send the Xbox button, Esc or Alt + Tab to the PC.
 
-Xbox mode, on by default: the PC sees every controller as an Xbox controller, and Estrade’s menus do the same. The buttons shown are an Xbox controller’s, and the bottom button confirms, B on a Nintendo controller.
+The PC sees every controller as an Xbox controller, so games show Xbox buttons, even with a PlayStation or Nintendo controller.
 
-In a game, the game decides what the buttons do. “Swap A/B and X/Y”, in the TV settings, swaps the buttons for the game; in Xbox mode, the menus follow too.
+In a game, the game decides what the buttons do. “Swap A/B and X/Y”, in the TV settings, swaps the buttons for the game and for the menus.
 
 Each controller becomes a player, four for most games. “Controller test”, in the settings, checks the buttons or reassigns them.
+
+The controller driver is chosen in the assistant’s settings: ViGEmBus, the default, or Estrade’s open-source driver, still experimental. If something goes wrong, switch back to ViGEmBus.
 
 ## Settings and network
 

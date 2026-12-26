@@ -1,0 +1,33 @@
+name: Proposer un plugin / Submit a plugin
+description: Pour le catalogue de l'assistant Windows / For the catalogue in the Windows assistant
+title: "[Plugin] "
+body:
+  - type: markdown
+    attributes:
+      value: "Le code est relu avant d'entrer au catalogue. / The code is reviewed before it enters the catalogue."
+  - type: input
+    id: code
+    attributes:
+      label: Dépôt GitHub / GitHub repository
+      placeholder: "https://github.com/…"
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: "Publie d'abord une version (« release ») sur ce dépôt, avec le fichier .zip du plugin. Les mises à jour viendront du même dépôt. / First publish a release on this repository, with the plugin's .zip file. Updates will come from the same repository."
+  - type: textarea
+    id: quoi
+    attributes:
+      label: Que fait-il ? / What does it do?
+      description: Dis aussi quelles données il envoie, et où. / Also say what data it sends, and where.
+    validations:
+      required: true
+  - type: checkboxes
+    id: regles
+    attributes:
+      label: Règles / Rules
+      options:
+        - label: Il ne fournit ni jeux, ni BIOS, ni clés, et ne mène pas vers des sites qui les partagent sans autorisation. / It does not provide games, BIOS files or keys, nor point to sites that share them without permission.
+          required: true
+        - label: J'accepte qu'Estrade héberge ce fichier et le propose dans l'assistant. / I agree that Estrade hosts this file and offers it in the assistant.
+          required: true

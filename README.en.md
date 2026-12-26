@@ -5,7 +5,7 @@
 
 ![The Estrade home screen on the TV](img/en/accueil.webp)
 
-Estrade brings your Steam, Epic and GOG games and your emulators together on an Android TV, and starts them with a controller. The game runs on your PC, the TV shows the picture. It is free, needs no account and speaks six languages.
+Estrade brings your Steam, Epic, GOG, Xbox, EA, Ubisoft, Battle.net and Amazon games and your emulators together on an Android TV, and starts them with a controller. The game runs on your PC, the TV shows the picture. It is free, needs no account and speaks six languages.
 
 ## Download
 
@@ -31,7 +31,7 @@ Updates then arrive on their own.
 
 Full guide: [English](docs/guide-en.md) · [Français](docs/guide-fr.md) · [Nederlands](docs/guide-nl.md) · [Deutsch](docs/guide-de.md) · [Español](docs/guide-es.md) · [Italiano](docs/guide-it.md)
 
-[What's new (French)](NOUVEAUTES.md) · [Website](https://estrade-gaming.duckdns.org/?lang=en) · [Report a problem](https://github.com/mystery2312/estrade-app/issues/new/choose)
+[Plugins: find or make one](docs/plugins-en.md) · [What's new (French)](NOUVEAUTES.md) · [Website](https://estrade-gaming.duckdns.org/?lang=en) · [Report a problem](https://github.com/mystery2312/estrade-app/issues/new/choose)
 
 ![Games in the Windows assistant](img/en/pc-jeux.webp)
 

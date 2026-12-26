@@ -21,7 +21,7 @@ El asistente es un solo archivo, Estrade-PC.exe, sin instalación.
 4. Elige un usuario y una contraseña para proteger el acceso a Sunshine. Se quedan en este PC.
 5. Activa los mandos cuando el asistente lo proponga: instala el controlador gratuito ViGEmBus.
 
-El asistente tiene cuatro páginas: Este PC (estado, suspensión y apagado, ayuda), Mis juegos, Emuladores y Mi TV (vinculación).
+El asistente tiene cinco páginas: Este PC (estado, suspensión y apagado, ayuda), Mis juegos, Emuladores, Mi TV (vinculación) y Plugins.
 
 ## Instalar la app en la tele
 
@@ -48,7 +48,7 @@ Si la vinculación falla, haz clic en «Desbloquear» en la página Mi TV y mues
 
 ## Añadir juegos de PC
 
-Los juegos de Steam, Epic y GOG se encuentran solos: solo tienes que elegir cuáles mostrar en la tele.
+Los juegos de Steam, Epic, GOG, Xbox, EA, Ubisoft, Battle.net y Amazon se encuentran solos: solo tienes que elegir cuáles mostrar en la tele.
 
 1. Abre la página Mis juegos del asistente.
 2. Haz clic en un juego para añadirlo a la tele o quitarlo. Los juegos que están en la tele aparecen rodeados en amarillo.
@@ -66,7 +66,7 @@ Para las consolas más habituales, el asistente instala el emulador y crea la ca
 
 1. En la página Emuladores, haz clic en «Instalar emuladores», marca tus consolas y pulsa «Instalar».
 2. Pon tus juegos en su carpeta: el botón «Carpeta» la abre.
-3. Haz clic en «Abrir» para configurar tu mando una vez y elegir la BIOS de tu propia consola si el emulador la pide.
+3. Haz clic en «Abrir» una vez y elige la BIOS de tu propia consola si el emulador la pide. Al volver, Estrade configura tu mando.
 4. Añade los juegos a la tele en Mis juegos.
 
 ¿Ya tienes tus juegos guardados? «Buscar en una carpeta» reconoce las consolas y enlaza cada carpeta sin mover tus archivos.
@@ -79,7 +79,23 @@ Para un emulador que ya tienes o que no está en la lista:
 
 Los emuladores de PS4, PS5 y Xbox One son experimentales: aún inician pocos juegos. Para un emulador desconocido, indica sus tipos de archivo y opciones en «Ajustes de inicio».
 
-Configura los mandos una vez en cada emulador, eligiendo un mando de Xbox (XInput). Prefiere «ventana sin bordes» a la pantalla completa exclusiva.
+Estrade configura el mando en la mayoría de los emuladores: página Emuladores, «Configurar los mandos». Abre antes el emulador una vez para que cree sus ajustes. Prefiere «ventana sin bordes» a la pantalla completa exclusiva.
+
+## Ajustes y PC modestos
+
+El asistente mira el procesador, la memoria y la tarjeta gráfica, y elige solo los ajustes adecuados. Para cambiarlos, abre la página Este PC y haz clic en «Ver los ajustes».
+
+- «Aligerar todo» apaga lo que no es imprescindible y exige menos trabajo al PC.
+- «Todo automático» deja que el asistente vuelva a elegir.
+- «Pantalla para la tele» añade una pantalla virtual con la resolución de tu tele, encendida solo durante la partida. Se necesita Windows 10 versión 2004 o posterior.
+
+## Plugins
+
+Complementos para el asistente de Windows, que se instalan con un clic en su página Plugins. Cada uno indica lo que puede hacer y no tiene acceso a tus archivos ni a tus programas.
+
+También puedes instalar un archivo .zip de otro sitio, por tu cuenta y riesgo: Estrade solo revisa los plugins del catálogo.
+
+[Ver el catálogo](https://estrade-gaming.duckdns.org/plugins-catalogue.html) · [Crear un plugin](https://estrade-gaming.duckdns.org/plugins.html)
 
 ## Carátulas
 
@@ -93,12 +109,12 @@ Sin carátula, pasa el ratón por el juego en Mis juegos y haz clic en el lápiz
 
 ## Jugar con el mando
 
-En los menús de Estrade, cada mando confirma con su propio botón, y los botones que aparecen abajo siguen el mando que usas.
+En los menús de Estrade, el botón de abajo confirma en todos los mandos, y la ayuda de la parte inferior muestra los botones de un mando de Xbox.
 
 | Acción | Xbox | PlayStation | Nintendo | Mando a distancia |
 | --- | --- | --- | --- | --- |
-| **Confirmar** | A | ✕ | A (B en modo Xbox) | OK |
-| **Atrás** | B | ○ | B (A en modo Xbox) | Atrás |
+| **Confirmar** | A | ✕ | B (abajo) | OK |
+| **Atrás** | B | ○ | A (derecha) | Atrás |
 | **Opciones del juego** | Y | △ | X | Mantener OK pulsado |
 | **Buscar un juego** | X | □ | Y | Lupa de arriba |
 | **Cambiar de consola** | LB / RB | L1 / R1 | L / R | Logos de arriba |
@@ -106,11 +122,13 @@ En los menús de Estrade, cada mando confirma con su propio botón, y los botone
 
 El menú de Estrade en el juego se abre manteniendo pulsados los dos botones. Permite volver al inicio sin cerrar el juego, salir del juego o enviar al PC el botón Xbox, Esc o Alt + Tab.
 
-Modo Xbox, activado por defecto: el PC ve todos los mandos como mandos de Xbox, y los menús de Estrade hacen lo mismo. Los botones que aparecen son los de un mando de Xbox, y el botón de abajo confirma, B en un mando de Nintendo.
+El PC ve todos los mandos como mandos de Xbox: los juegos muestran los botones de Xbox, incluso con un mando de PlayStation o Nintendo.
 
-En el juego, es el juego el que decide los botones. «Invertir A/B y X/Y», en los ajustes de la tele, intercambia los botones para el juego; en modo Xbox, los menús también siguen.
+En el juego, es el juego el que decide los botones. «Invertir A/B y X/Y», en los ajustes de la tele, intercambia los botones para el juego y para los menús.
 
 Cada mando se convierte en un jugador, cuatro en la mayoría de los juegos. «Prueba de mandos», en los ajustes, comprueba los botones o los reasigna.
+
+El controlador de los mandos se elige en los ajustes del asistente: ViGEmBus, la opción inicial, o el controlador libre de Estrade, todavía experimental. Si algo falla, vuelve a ViGEmBus.
 
 ## Ajustes y red
 

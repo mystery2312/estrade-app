@@ -1,0 +1,14 @@
+{
+  "api": 1,
+  "id": "steamgriddb",
+  "name": "SteamGridDB",
+  "version": "1.0.1",
+  "author": "Estrade",
+  "description": { "en": "Looks for missing covers on SteamGridDB first.", "fr": "Cherche d’abord les jaquettes manquantes sur SteamGridDB.", "nl": "Zoekt ontbrekende covers eerst op SteamGridDB.", "de": "Sucht fehlende Cover zuerst auf SteamGridDB.", "es": "Busca primero en SteamGridDB las carátulas que faltan.", "it": "Cerca prima su SteamGridDB le copertine mancanti." },
+  "homepage": "https://www.steamgriddb.com/profile/preferences/api",
+  "permissions": ["covers"],
+  "hosts": ["www.steamgriddb.com", "*.steamgriddb.com"],
+  "settings": [
+    { "key": "token", "type": "password", "label": { "en": "SteamGridDB API key", "fr": "Clé API SteamGridDB", "nl": "SteamGridDB-API-sleutel", "de": "SteamGridDB-API-Schlüssel", "es": "Clave API de SteamGridDB", "it": "Chiave API di SteamGridDB" }, "help": { "en": "Free, in your SteamGridDB account preferences, under API.", "fr": "Gratuite, dans les préférences de ton compte SteamGridDB, rubrique API.", "nl": "Gratis, in de voorkeuren van je SteamGridDB-account, onder API.", "de": "Kostenlos, in den Einstellungen deines SteamGridDB-Kontos unter API.", "es": "Gratis, en las preferencias de tu cuenta de SteamGridDB, sección API.", "it": "Gratuita, nelle preferenze del tuo account SteamGridDB, sezione API." } }
+  ]
+}

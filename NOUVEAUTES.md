@@ -1,5 +1,19 @@
 # Nouveautés
 
+## App 2.1.3 · Assistant 2.16.0 · Batocera 1.1.1 · Steam Deck 1.0.0 · Switch 1.0.0
+
+Une grosse mise à jour de l'assistant Windows. Essayée surtout en simulation et sur des machines d'essai : signale ce qui ne va pas.
+
+- **Manettes réglées dans les émulateurs** : page Émulateurs, « Régler les manettes ». Concerne DuckStation, PCSX2, RPCS3, Dolphin, Cemu, melonDS, Azahar, Snes9x et la famille yuzu. RetroArch, PPSSPP, Xenia et mGBA reconnaissent la manette tout seuls. Ouvre chaque émulateur une fois avant. Les réglages d'avant sont gardés à côté.
+- **Plugins** : une nouvelle page ajoute des fonctions en un clic, comme la bibliothèque d'un serveur RomM ou les jaquettes de SteamGridDB. [En créer un](https://github.com/mystery2312/estrade-app/blob/main/docs/plugins-fr.md).
+- **Plus de boutiques** : les jeux Xbox et Game Pass, EA, Ubisoft, Battle.net et Amazon rejoignent Steam, Epic et GOG.
+- **Réglages automatiques** : l'assistant regarde ton PC et choisit des réglages adaptés, que tu peux changer. « Tout alléger » aide les petits PC.
+- **Écran pour la télé** : un écran virtuel à la définition de ta télé, allumé seulement pendant la partie. À activer dans les réglages, Windows 10 version 2004 ou plus récent.
+- **Pilote de manette au choix** : ViGEmBus, ou le nouveau [pilote libre d'Estrade](https://github.com/mystery2312/estrade-gamepad), encore expérimental. ViGEmBus reste le choix de départ.
+- **Jeu Steam qui ignore la manette** : page Ce PC, « Voir les étapes », choisis le jeu et Steam s'ouvre au bon endroit.
+- **Jeu resté ouvert** : quand il bloque un réglage, l'assistant propose de le fermer.
+- **Télé : toujours une manette Xbox** : le réglage « Mode Xbox » disparaît, il est actif en permanence. Tu peux toujours réattribuer les boutons dans « Essai des manettes ».
+
 ## App 2.1.2 · Assistant 2.12.3 · Batocera 1.1.1 · Steam Deck 1.0.0 · Switch 1.0.0
 
 - **Version normale ou bêta, au choix** : dans l'assistant Windows, sous le numéro de version, l'interrupteur « Version bêta » donne les nouveautés avant tout le monde, avec parfois des bugs. L'éteindre remet la version normale. Sur la télé, le même interrupteur est dans Paramètres, Application : la bêta s'installe à côté de l'app normale, à associer une fois au PC. Change les deux ensemble.
