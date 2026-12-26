@@ -1,5 +1,9 @@
 # Nouveautés
 
+## App 2.1.3 · Assistant 2.16.1 · Batocera 1.1.1 · Steam Deck 1.0.0 · Switch 1.0.0
+
+- **Manette dans RetroArch** (Nintendo 64, Super Nintendo…) : avec le pilote d'Estrade, elle restait muette dans les jeux lancés depuis la télé. Corrigé. Mets l'assistant à jour, puis relance le jeu. ViGEmBus n'était pas touché.
+
 ## App 2.1.3 · Assistant 2.16.0 · Batocera 1.1.1 · Steam Deck 1.0.0 · Switch 1.0.0
 
 Une grosse mise à jour de l'assistant Windows. Essayée surtout en simulation et sur des machines d'essai : signale ce qui ne va pas.
